@@ -6,7 +6,7 @@ Prices are in US dollars. Shopify bills monthly prices and usage charges every 3
 
 This article covers only this Shopify app, not other products called Label Wizard.
 
-Prices checked: 21 November 2026. The [Label Wizard listing in the Shopify App Store](https://apps.shopify.com/label-wizard) always shows the current prices.
+Prices checked: 6 December 2026. The [Label Wizard listing in the Shopify App Store](https://apps.shopify.com/label-wizard) always shows the current prices.
 
 ### The two plans
 
