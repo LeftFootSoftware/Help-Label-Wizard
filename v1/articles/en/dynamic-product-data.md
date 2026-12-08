@@ -29,7 +29,9 @@ The field appears highlighted in the text box, and the canvas shows that product
 - **Options:** Option1, Option2 and Option3, each as **.Name** (for example "Color") and **.Value** (for example "Black").
 - **Metafields:** a variant metafield shows in the list as, for example, **Variant.Metafield(custom, fnsku)**.
 
-The list has no field for vendor, product type, weight, inventory quantity, cost or location.
+The list has no field for vendor, product type, weight, inventory quantity, cost or location. It also has no order fields, such as the order number.
+
+**Price** is the variant's price in Shopify. Choosing a **Location** on the **Print labels** page changes the stock-based quantities, not the price on the label.
 
 ### Fields in barcodes, QR codes and images
 

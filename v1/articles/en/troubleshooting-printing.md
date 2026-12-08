@@ -5,6 +5,7 @@ Find the problem you see below, follow its steps, and print again. If nothing he
 - **Your sheet or roll is not in the list when you print** (the sheet's label size does not match the design's size): see *Your sheet or roll is not in the list* below.
 - **Labels print on spots you already used** (used positions were not skipped): see *Labels print on positions you already used* below.
 - **Labels are shifted on the sheet** (browser scale or margins): see *Labels are misaligned on the sheet* below.
+- **A date, web address or page number such as "1/1" prints on the page** (browser headers and footers): see *Extra text prints on the page* below.
 - **A label prints with no barcode** (the variant has no barcode in Shopify): see *A label prints without its barcode* below.
 - **A barcode does not scan** (size or barcode format): see *Barcode will not scan* below.
 - **A price prints blank or with no currency sign** (the field was typed, not inserted): see *A price or formula prints blank* below.
@@ -40,6 +41,16 @@ The used positions stay blank, and labels start at the first free position. Choo
 4. Print one test page on plain paper, hold it against a label sheet, and check the fit before a large run.
 
 If you download a PDF instead of using the print dialog, set the same scale and margins in the program you print the PDF from. See [Get sharp, scannable barcodes](/category/account-troubleshooting/print-quality-dpi).
+
+### Extra text prints on the page
+
+Your browser or PDF viewer can add a date, title, web address or page number to the page. It is not part of your design, so you do not see it in the editor.
+
+1. In the print dialog, open **More settings**.
+2. Untick **Headers and footers**.
+3. Print one test page.
+
+If the text still prints, contact the Label Wizard team from the Dashboard.
 
 ### A label prints without its barcode
 
