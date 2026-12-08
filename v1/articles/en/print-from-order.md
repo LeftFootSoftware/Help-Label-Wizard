@@ -19,7 +19,7 @@ Print labels for the products in one Shopify order, with each product's label co
 
 ### What an order print covers
 
-- **One order at a time.** These steps start from a single order page.
+- **That order's products.** When you start from an order page, the print page lists the products in that order only.
 - **No order number on the label.** The field list has no order fields. The order number shows on the **Print labels** page only.
 - **No fulfilment filter.** To label an unfulfilled order, open that order and follow the steps above.
 
