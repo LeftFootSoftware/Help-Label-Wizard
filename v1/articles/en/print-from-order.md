@@ -17,6 +17,12 @@ Print labels for the products in one Shopify order, with each product's label co
 
 ![screenshot:Print labels for order dialog with Design set to Product barcode label, and the Close and Print labels buttons](PrintFromOrderModal-v2.png)
 
+### What an order print covers
+
+- **One order at a time.** These steps start from a single order page.
+- **No order number on the label.** The field list has no order fields. The order number shows on the **Print labels** page only.
+- **No fulfilment filter.** To label an unfulfilled order, open that order and follow the steps above.
+
 ### If something goes wrong
 
 - **The print button is grey:** the rows start unticked. Tick the products you want.

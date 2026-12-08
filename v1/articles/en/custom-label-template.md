@@ -10,7 +10,7 @@ If your sheet or roll is not in **Sheets and rolls**, add its measurements once 
 ### Describe the page
 
 1. In the sidebar, open **Sheets and rolls**, then choose **Add custom**. The **Add custom size** window opens.
-2. In **Name**, type a name you will recognise, for example "Kraft tags 2 x 1 in".
+2. In **Name**, type a name you will recognise, for example "Kraft tags 2 x 1 in" or "Jewellery tags 22 x 24 mm".
 3. Under **Display units**, choose **mm**, **cm** or **in**.
 4. In **Sheet or roll**, choose **Sheet** for a page of labels, or **Continuous Feed** for a roll.
 5. For a sheet, choose its **Paper Size**, for example **Letter**. To type your own page width and height, choose **Custom**.
