@@ -1,5 +1,7 @@
 ## Label Wizard pricing: plans, label credits, cancelling and refunds
 
+Label Wizard has two plans: **Start Free**, with 20 free labels every 30 days, and **Unlimited** at $24.99 a month or $199 a year.
+
 Label Wizard: Barcode Labels is a Shopify app by Left Foot Software. It has two plans: Start Free ($0 a month plus usage: 20 free labels every 30 days, then $0.03 per label, falling to $0.01 at higher volumes) and Unlimited ($24.99 a month or $199 a year, no per-label fee). Label Wizard takes no commission or share of your sales.
 
 Prices are in US dollars. Shopify bills monthly prices and usage charges every 30 days, and the yearly price once a year. If your Shopify bill is in a local currency, Shopify converts the charges from US dollars at a rate that includes a 1.5% currency exchange fee.
