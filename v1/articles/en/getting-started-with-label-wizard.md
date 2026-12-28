@@ -9,6 +9,14 @@ Print your first barcode label: match your label stock, add your product's barco
 - Your label stock, with the part number or size on its pack, for example Avery 5160.
 - A printer. Start Free includes 20 free labels every 30 days. See [How do plans and label credits work?](/category/getting-started/plans-and-credits)
 
+### The fastest way: ask Sidekick
+
+1. In **My designs**, choose **Design a label**, then **Create with Sidekick**.
+2. Tell Sidekick the size and what the label shows, for example "Create a 2 x 1 in price label with the product name, price and barcode."
+3. Sidekick lays out the design in the editor. Check it, choose **Save**, then go to step 3 below to print.
+
+See [Design a label with Shopify Sidekick](/category/getting-started/sidekick-labels). If you don't see **Create with Sidekick**, or you'd rather build the label yourself, follow the steps below.
+
 ### 1. Find your label stock
 
 1. In your Shopify admin, open **Apps**, then **Label Wizard**. The **Dashboard** opens.
@@ -20,8 +28,6 @@ Print your first barcode label: match your label stock, add your product's barco
 The label editor opens at your stock's label size.
 
 ![screenshot:Sheets and rolls page searched for 5160, with the search box and the Design a label button on the Avery 5160 card outlined](SheetsAndRollsSearch-v3.png)
-
-If you see **Create with Sidekick** in the window, you can ask Sidekick to build the label instead. See [Design a label with Shopify Sidekick](/category/designing-labels/sidekick-labels).
 
 If your stock is not listed, see [Add a label size that isn't listed](/category/sheets-rolls-templates/custom-label-template).
 

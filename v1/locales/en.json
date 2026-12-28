@@ -10,6 +10,7 @@
       "updated": "2026-11-05",
       "articles": [
         "getting-started-with-label-wizard",
+        "sidekick-labels",
         "plans-and-credits",
         "choosing-label-stock"
       ]
@@ -40,7 +41,6 @@
         "design-library",
         "manage-saved-designs",
         "label-editor-basics",
-        "sidekick-labels",
         "text-and-rich-text",
         "adding-barcodes",
         "adding-qr-codes",

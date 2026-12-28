@@ -11,7 +11,7 @@ Create a new design at your label's exact size, from your sheet or roll, from a 
 
 - **From your sheet or roll:** the surest way to match your stock. Open **Sheets and rolls**, find your part number and choose **Design a label** on its card. See [Find your label sheet or roll (Avery, Online Labels, Dymo, Uline)](/category/sheets-rolls-templates/sheets-and-rolls).
 - **From a ready-made design:** copy a finished layout. See [Start from a ready-made design](/category/designing-labels/design-library).
-- **With Sidekick:** describe the label and let Sidekick build it. See [Design a label with Shopify Sidekick](/category/designing-labels/sidekick-labels).
+- **With Sidekick:** describe the label and let Sidekick build it. See [Design a label with Shopify Sidekick](/category/getting-started/sidekick-labels).
 - **From scratch:** choose what the label prints from, its shape and its size yourself, as below.
 
 ### Start from scratch
