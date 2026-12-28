@@ -12,24 +12,26 @@ Pick the products and variants you need, choose your label sheet or roll, and pr
 
 Open your saved design and choose **Print**. You can also start from a product or variant page; see [Print labels from a product page](/category/printing/admin-blocks-and-actions) or [Print labels for an order](/category/printing/print-from-order).
 
-The page shows your design's name at the top and a **Products** list with one row per variant.
+The **Print labels** page shows your design in the **Design** card, with what it prints, for example **One label per variant**. The **Products** list has one row per record at that level: a variant, product, order or customer.
 
 ### Find the products
 
 1. Type in **Search products by title or barcode** to narrow the list.
-2. To use stock levels from one location, open **Location** and choose it.
-3. To filter further, choose **Add filter**, then **Product types**, **Product status** or **Product tags**.
+2. To use stock levels from one location, open **Location** and choose it. This is only on designs that print one label per variant.
+3. To filter further, choose **Add filter**, then **Product types**, **Product status** or **Product tags**. These are on product and variant designs.
 4. To remove every filter, choose **Clear all**.
+
+Designs that print one label per customer or per order have only the search box.
 
 ### Select products and set quantities
 
-1. Tick the rows you want to print. To include every product that matches your filters, choose the **Select all** link next to the count (for example **Select all 2+ products**). See [Print labels for every product at once](/category/printing/print-all-products).
+1. Tick the rows you want to print. To include every product that matches your filters, choose **Select all matching products** next to the count. It appears when the list has more than one page. See [Print labels for every product at once](/category/printing/print-all-products).
 2. Type a number in a row's quantity box, or select rows and choose **Set Quantity** to give them all the same number.
 3. Check the count next to the ticks, for example "2 selected", and the number on the print button. Rows you ticked can stay ticked after a new search, even when the search hides them.
 
 If your **Default print quantity** is **Inventory on hand**, the page says "Quantities match inventory for the selected location, up to 500 per product. You can edit any quantity." See [Set how many labels print](/category/printing/label-quantities).
 
-![screenshot:Print labels page with two Canvas Tote variants selected, Set Quantity and both quantity boxes outlined, and Print 2 labels](PrintingLabelsPage-v2.png)
+![screenshot:Print labels page with the Design card, two Gift Card variants selected, Set Quantity and both quantity boxes outlined, and Print 2 labels](PrintingLabelsPage-v3.png)
 
 ### Choose your sheet or roll
 
@@ -58,6 +60,8 @@ The page confirms the run, for example "Successfully Printed 2 labels from 2 sel
 - **Your sheet or roll is not in the list:** its size does not match the design. See [Fix common printing problems](/category/account-troubleshooting/troubleshooting-printing).
 - **Labels land on the wrong spots:** check scale and margins in the print dialog. See [Fix common printing problems](/category/account-troubleshooting/troubleshooting-printing).
 - **A label has no barcode:** that variant has no barcode in Shopify. See [Fix common printing problems](/category/account-troubleshooting/troubleshooting-printing).
+- **The page says Customer access needed:** the design uses customer fields, and the print button stays grey until you allow access. Choose **Allow**, then print.
+- **The page says Some customer data is not available:** Shopify has not yet approved Label Wizard for some protected customer data the design uses, such as email or phone. The print button stays grey while the design uses those fields. Remove them from the design to print now.
 
 ### Related articles
 

@@ -1,6 +1,6 @@
 ## Fix common printing problems
 
-Find the problem you see below, follow its steps, and print again. If nothing here fixes it, contact the Label Wizard team from the Dashboard.
+Find the problem you see below, follow its steps, and print again. If nothing here fixes it, contact the Label Wizard team. See *Contact support* below.
 
 - **Your sheet or roll is not in the list when you print** (the sheet's label size does not match the design's size): see *Your sheet or roll is not in the list* below.
 - **Labels print on spots you already used** (used positions were not skipped): see *Labels print on positions you already used* below.
@@ -10,6 +10,7 @@ Find the problem you see below, follow its steps, and print again. If nothing he
 - **A barcode does not scan** (size or barcode format): see *Barcode will not scan* below.
 - **A price prints blank or with no currency sign** (the field was typed, not inserted): see *A price or formula prints blank* below.
 - **A PDF downloads when you expected the print dialog, or the reverse** (the **When you print** setting): see *The print dialog does not open* below.
+- **Customer access needed, or a customer's email or phone is missing** (customer permission): see *Customer fields are blocked or blank* below.
 
 ### Your sheet or roll is not in the list
 
@@ -50,11 +51,11 @@ Your browser or PDF viewer can add a date, title, web address or page number to 
 2. Untick **Headers and footers**.
 3. Print one test page.
 
-If the text still prints, contact the Label Wizard team from the Dashboard.
+If the text still prints, contact the Label Wizard team. See *Contact support* below.
 
 ### A label prints without its barcode
 
-The barcode comes from the variant's **Barcode** field in Shopify, or from its **SKU** if you chose SKU for the barcode. When that field is empty, the label prints with an empty space where the barcode goes.
+The barcode comes from the field in the barcode's **Content**: the variant's **Barcode** in Shopify, or its **SKU** if you put **Variant.SKU** there. When that field is empty, the label prints with an empty space where the barcode goes.
 
 The editor still draws a faint grey barcode for these variants. That placeholder does not print.
 
@@ -76,16 +77,14 @@ See [Add a barcode](/category/designing-labels/adding-barcodes).
 
 ### A price or formula prints blank
 
-A product field typed by hand is not read as product data. Typed as plain text, it prints the words themselves, for example "Variant.Price". Typed inside a formula, the editor shows a red message such as:
-
-> Formula $MONEY(Variant.Price) cannot be evaluated: Disallowed expression node: MemberExpression. It will print blank.
+A product field typed by hand is not read as product data. Typed as plain text, it prints the words themselves, for example "Variant.Price". When a formula can't print, the text box says "The formula … can't print", with the reason, and "Click it to fix it."
 
 1. Select the text on your design.
-2. Delete the field name you typed.
+2. Delete the field name you typed, or click the formula to fix it.
 3. Type **@** and choose the field from the list. It appears as a highlighted field inside the text.
 4. Check the label preview.
 
-The preview now shows the value. Use `$MONEY(@Variant.Price)` rather than the plain price field when you want the price to print with its currency sign. See [Format values with formulas](/category/designing-labels/formulas-and-expressions).
+The preview now shows the value. Use **$MONEY()** around the price field when you want the price to print with its currency symbol. See [Format values with formulas](/category/designing-labels/formulas-and-expressions).
 
 ### The print dialog does not open
 
@@ -97,14 +96,23 @@ The **When you print** setting decides what happens when you print.
 
 The setting saves as soon as you choose it. Your next print follows it.
 
+On an iPhone or iPad, Label Wizard always makes a PDF, whatever the setting. Tap **Open PDF** in **Your PDF is ready**, then use **Share** to print it.
+
+### Customer fields are blocked or blank
+
+- **Customer access needed:** the design uses customer fields, and the print button stays grey until you allow access. Choose **Allow**, then print again.
+- **Some customer data is not available:** Shopify has not yet approved Label Wizard for some protected customer data the design uses, such as email or phone. The print button stays grey while the design uses those fields. Remove them from the design to print now.
+
 ### Contact support
 
-From the Label Wizard **Dashboard**:
+On the Label Wizard **Dashboard**, the **Free setup help** card has:
 
-- **Chat with us** starts a chat with the Label Wizard team.
-- **Book a call** books a 30-minute call for setup help, a walkthrough, or feature requests.
+- **Chat with us**, to start a chat with the Label Wizard team.
+- **Book a call**, to talk to the team on Zoom for setup help, a walkthrough, or feature requests.
 
-![screenshot:Dashboard cards "Need help?" with a Chat with us button and "Prefer to talk it through?" with a Book a call button](TroubleshootingPrintingSupportCards.png)
+The **Help** page has the same actions.
+
+![screenshot:Dashboard Free setup help card: "Talk to our team on Zoom, or chat with us now." with Book a call and Chat with us buttons](TroubleshootingPrintingSupportCards-v2.png)
 
 ### Related articles
 

@@ -10,18 +10,18 @@ Set each product's label count on the **Print labels** page, one row at a time o
 
 Type a number in the product's **Label Count** box. That many labels print for that product or variant.
 
-![screenshot:Print labels page with Canvas Tote Natural and Black selected, both quantity boxes set to 1 and outlined, and Set Quantity outlined](PrintingLabelsPage-v2.png)
+![screenshot:Print labels page with two Gift Card variants selected, both quantity boxes set to 1 and outlined, and Set Quantity outlined](PrintingLabelsPage-v3.png)
 
 ### Set the same count for many products
 
 1. Tick the products.
 2. Choose **Set Quantity**.
 3. Type the number in **Quantity**.
-4. Choose **Apply to Selected Only** for the ticked products, or **Apply to All** for every product in the list.
+4. Choose **Apply to Selected Only** for the ticked products, or **Apply to All** for every row on this page.
 
 ### Print every product in the list
 
-1. Tick one product, then choose the **Select all** button, for example **Select all 2+ products**. The page says, for example, "All 2+ products are selected", and the **Label Count** column hides.
+1. Tick one product, then choose **Select all matching products**. The page says "All matching products selected", and the **Label Count** column hides.
 2. Choose **Print All**.
 3. In **Print All Filtered Products**, type the **Quantity for all products**, then choose **Print All**.
 

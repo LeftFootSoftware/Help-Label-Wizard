@@ -12,10 +12,10 @@ Changes save as soon as you make them. There is no Save button on this page.
 
 Shows your plan and billing, with a **Change plan** button. See [How do plans and label credits work?](/category/getting-started/plans-and-credits)
 
-### Language and Unit Settings
+### Language and units
 
 - **Language:** the language of the app's screens.
-- **Unit:** **mm**, **cm** or **in**, for the sizes the app shows. Pages with their own **mm**, **cm** and **in** buttons, such as **Sheets and rolls**, let you switch there too.
+- **Unit Settings:** **mm**, **cm** or **in**, for the sizes the app shows. Pages with their own **mm**, **cm** and **in** buttons, such as **Sheets and rolls**, let you switch there too.
 
 ### Print settings
 

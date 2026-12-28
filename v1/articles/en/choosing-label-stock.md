@@ -25,7 +25,7 @@ Rolls suit shops that print labels often, because there is no sheet to line up.
 
 ### Which brands are listed
 
-**Sheets and rolls** lists more than 400 sheets and rolls from Avery, Dymo, Online Labels and Uline. One row often covers several part numbers that share a size, so search for the number on your pack.
+**Sheets and rolls** lists more than 400 sheets and rolls from Avery, Dymo, Online Labels and Uline. One card often covers several part numbers that share a size, so search for the number on your pack.
 
 If your stock is not listed, add its size yourself. See [Add a label size that isn't listed](/category/sheets-rolls-templates/custom-label-template).
 
@@ -33,17 +33,17 @@ If your stock is not listed, add its size yourself. See [Add a label size that i
 
 1. In the sidebar, open **Sheets and rolls**.
 2. In **Search sheets and rolls**, type the part number on your pack, for example **5160**.
-3. Check the row's **Label size**, **Layout** and **Paper size** against your pack.
-4. Choose **Design a label** on that row to start a design at that size.
+3. Check the card's label size, layout and paper size against your pack, for example "10 × 3 · 30 labels · Letter".
+4. Choose **Design a label** on that card to start a design at that size.
 
 When you print, Label Wizard offers only the sheets and rolls that match your design's size.
 
-![screenshot:Sheets and rolls page listing label stock with Product, Label size, Layout, Paper size and Actions columns](ChoosingStockSheetsAndRolls-v2.png)
+![screenshot:Sheets and rolls page showing label stock as cards, each with its brands, label size, layout and paper size, and a Design a label button](ChoosingStockSheetsAndRolls-v3.png)
 
 ### If something goes wrong
 
 - **Your pack's part number finds nothing:** search for another number on the pack, or add the size with **Add custom**.
-- **A search by size such as 4x6 finds nothing:** search by part number instead, or add the size with **Add custom**.
+- **A search by size such as 4x6 finds nothing:** choose **Add filter**, then **Shape** and **Size**, or search by part number instead.
 - **Labels on a sheet print out of line:** see [Fix common printing problems](/category/account-troubleshooting/troubleshooting-printing).
 
 ### Related articles

@@ -17,7 +17,7 @@ Copy a ready-made design from the **Design gallery**, then change it to fit your
 
 ### What happens
 
-**Use this design** creates your own copy straight away and opens it in the editor. The copy takes the design's name plus a number, for example "Apparel Hang Tag-(3)", and appears in **My designs**.
+**Use this design** creates your own copy straight away and opens it in the editor. The copy takes the design's name and appears in **My designs**. If you already have a design with that name, a number is added, for example "Apparel Hang Tag-(3)".
 
 ### Designs in the gallery
 

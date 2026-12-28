@@ -14,12 +14,14 @@ Print your first barcode label: match your label stock, add your product's barco
 1. In your Shopify admin, open **Apps**, then **Label Wizard**. The **Dashboard** opens.
 2. In the sidebar, open **Sheets and rolls**.
 3. In **Search sheets and rolls**, type the part number on your pack, for example **5160**.
-4. On the matching row, choose **Design a label**.
+4. On the matching card, choose **Design a label**.
 5. Type a name in **Design name**, for example "Product barcode label", and choose **Create**.
 
 The label editor opens at your stock's label size.
 
-![screenshot:Sheets and rolls page searched for 5160, with the search box and the Design a label button on the Avery 5160 row outlined](SheetsAndRollsSearch-v2.png)
+![screenshot:Sheets and rolls page searched for 5160, with the search box and the Design a label button on the Avery 5160 card outlined](SheetsAndRollsSearch-v3.png)
+
+If you see **Create with Sidekick** in the window, you can ask Sidekick to build the label instead. See [Design a label with Shopify Sidekick](/category/designing-labels/sidekick-labels).
 
 If your stock is not listed, see [Add a label size that isn't listed](/category/sheets-rolls-templates/custom-label-template).
 
@@ -27,13 +29,13 @@ If your stock is not listed, see [Add a label size that isn't listed](/category/
 
 1. In the **Variant** panel, choose one of your products. The label previews with its data.
 2. Choose **Add object** (the **+** button), then **Barcode**.
-3. In the barcode's **Field**, choose **Barcode**. The barcode shows your product's number.
+3. The barcode's **Content** already holds **Variant.Barcode**, so the barcode shows your product's number.
 4. Choose **Add object** again, then **Text**.
 5. In the text box, type **@** and choose **Variant.DisplayName**.
 6. Drag the barcode and the text where you want them on the label.
 7. Choose **Save** in the **Unsaved changes** bar.
 
-![screenshot:Label editor for Product barcode label, with the outlined toolbar above the canvas and Canvas Tote - Natural above its barcode](StartHereEditor-v2.png)
+![screenshot:Label editor for Shoebox Label, with the outlined toolbar above the canvas, the product name and SKU on the label, and One label per variant under it](StartHereEditor-v3.png)
 
 ### 3. Print
 

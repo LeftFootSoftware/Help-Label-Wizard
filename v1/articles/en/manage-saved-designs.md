@@ -8,7 +8,9 @@ Rename a design, copy it to make a variation, or delete one you no longer need, 
 
 ### Find your designs
 
-In the app's menu, choose **My designs**. Each card shows the design's name, its size, and **Print labels** and **Edit** buttons. If you have many designs, the page controls at the bottom show where you are, for example "1 of 5".
+In the app's menu, choose **My designs**. Each card shows the design's name, its size, what it prints one label for (for example **One label per variant**), and a **Print labels** button. To open a design in the editor, click its picture, or open the card's menu and choose **Edit design**. If you have many designs, the page controls at the bottom show where you are, for example "1 of 5".
+
+From the label editor, choose **My designs** in the app's menu to go back to your list.
 
 ### Rename a design
 
@@ -21,7 +23,7 @@ In the app's menu, choose **My designs**. Each card shows the design's name, its
 1. On the design's card, open the menu.
 2. Choose **Duplicate design**.
 3. In **New design name**, keep the suggested name or type your own, then choose **Duplicate design**.
-4. On the copy's card, choose **Edit** to change it.
+4. To change the copy, click its picture, or open its menu and choose **Edit design**.
 
 Use a copy to try a new layout or a second label size without changing the design you print today.
 

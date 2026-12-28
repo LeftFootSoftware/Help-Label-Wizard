@@ -1,6 +1,6 @@
 ## Find your way around the label editor
 
-The editor shows your label on a canvas, with a toolbar above it and a **Variant** panel beside it. Here is what each part does.
+The editor shows your label on a canvas, with a toolbar above it and a record panel beside it. The panel is named after what the label prints from: **Variant**, **Product**, **Order** or **Customer**. Here is what each part does.
 
 ### Before you start
 
@@ -8,13 +8,13 @@ The editor shows your label on a canvas, with a toolbar above it and a **Variant
 
 ### The editor at a glance
 
-- **Top bar:** **My designs** takes you back to your designs. **Print** opens the print page for this design.
+- **Top bar:** **Back** returns you to where you opened the design. **Print** opens the print page for this design. You can also choose **My designs** in the app's menu to go back to your list.
 - **Toolbar:** the buttons above the canvas, described below, then zoom out (**-**), the zoom level and zoom in (**+**).
-- **Canvas:** your label at its real proportions, filled with the product chosen in the **Variant** panel. Its name and size show under it.
-- **Variant panel:** choose the product to preview. Search with **Filter variants**, narrow with **Product types**, **Product status** or **Product tags**, or step through products with the arrows.
-- **Settings panel:** select an object on the canvas and its settings open below the **Variant** panel.
+- **Canvas:** your label at its real proportions, filled with the record chosen in the record panel. Its name, size and what it prints, for example **One label per variant**, show under it.
+- **Record panel:** choose the variant, product, order or customer to preview. Search with the search box, for example **Search variants…**, or step through records with the arrows. On variant and product labels, narrow the list with **Product types**, **Product status** or **Product tags**. On labels that print one per order line, pick the **Order** first.
+- **Settings panel:** select an object on the canvas and its settings open below the record panel.
 
-![screenshot:Label editor: the outlined toolbar and zoom above the canvas, and Canvas Tote - Natural selected in the Variant panel](StartHereEditor-v2.png)
+![screenshot:Label editor: the outlined toolbar and zoom above the canvas, One label per variant under the label, and The Minimal Snowboard Winter selected in the Variant panel](StartHereEditor-v3.png)
 
 ### The toolbar buttons, left to right
 
@@ -40,7 +40,9 @@ If you choose **Print** before saving, the app asks "You have unsaved changes. S
 
 - **A toolbar button is grey:** select an object on the canvas first.
 - **Align and distribute is grey:** it needs two or more objects. Hold Shift and click each one.
-- **The canvas shows another product's data:** choose the product in the **Variant** panel. The preview changes; the design does not.
+- **The canvas shows another product's data:** choose the record in the record panel. The preview changes; the design does not.
+- **A Customer access needed banner shows:** the design uses customer fields. Choose **Allow** to let Label Wizard read your customers.
+- **Some customer data is not available:** Shopify has not yet approved Label Wizard for some protected customer data, such as email or phone. Those fields show empty, and the design can't print while it uses them. Remove them to print now.
 
 ### Related articles
 

@@ -159,6 +159,45 @@ async function mark(page, strategy, value) {
   if (!ok) throw new Error(`mark: ${strategy} "${value}" matched nothing`);
 }
 
+/**
+ * Draws the help style's outline (3px teal, rounded) on the controls a step names. The outline
+ * is drawn in the page, so a re-shoot keeps it instead of losing it to a later edit pass.
+ *
+ * Each target is a CSS selector, or `{ text, within }` for the first `within` element (default
+ * `button`) whose visible text is exactly `text`. Every target must match something.
+ */
+async function outline(page, targets) {
+  const missing = await page.evaluate((list) => {
+    document.querySelectorAll("[data-outline]").forEach((n) => {
+      n.style.outline = "";
+      n.style.outlineOffset = "";
+      n.style.borderRadius = "";
+      n.removeAttribute("data-outline");
+    });
+    const unmatched = [];
+    for (const target of list) {
+      const nodes =
+        typeof target === "string"
+          ? [...document.querySelectorAll(target)]
+          : [...document.querySelectorAll(target.within ?? "button")]
+              // Polaris renders hidden measuring copies of some buttons; skip them.
+              .filter((n) => n.getClientRects().length > 0 && getComputedStyle(n).visibility === "visible")
+              .filter((n) => (n.textContent ?? "").replace(/\s+/g, " ").trim() === target.text)
+              .slice(0, 1);
+      if (nodes.length === 0) unmatched.push(JSON.stringify(target));
+      for (const n of nodes) {
+        n.setAttribute("data-outline", "1");
+        n.style.outline = "3px solid #28808d";
+        n.style.outlineOffset = "2px";
+        n.style.borderRadius = "8px";
+      }
+    }
+    return unmatched;
+  }, targets);
+  if (missing.length > 0) throw new Error(`outline: nothing matched ${missing.join(", ")}`);
+  await sleep(300);
+}
+
 async function shoot(page, file) {
   const ticket = currentTicket();
   const el = await page.$('[data-shot="1"]');
@@ -178,17 +217,10 @@ async function shoot(page, file) {
 /** Open the editor for the design whose card heading matches `title`. */
 async function openDesign(page, hash, title) {
   await goto(page, hash, 6000);
-  // The sample-labels page puts every design in one card, so climbing to the card and taking its
-  // first Edit always opened the first sample. Take the next Edit after the heading instead.
+  // A design card opens from its picture, a button labelled "Edit <title>".
   const ok = await page.evaluate((needle) => {
-    const heading = [...document.querySelectorAll("h3,h4")].find(
-      (h) => (h.textContent ?? "").replace(/\s+/g, " ").trim() === needle,
-    );
-    if (heading == null) return false;
-    const edit = [...document.querySelectorAll("button")].find(
-      (b) =>
-        (b.textContent ?? "").trim() === "Edit" &&
-        (heading.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING) !== 0,
+    const edit = [...document.querySelectorAll("button[aria-label]")].find(
+      (b) => b.getAttribute("aria-label") === `Edit ${needle}`,
     );
     if (edit == null) return false;
     edit.click();
@@ -717,6 +749,240 @@ await stage("print-modal-roll", async () => {
   await shoot(page, "ThermalPrintersStockPicker.png");
 });
 
+// ------------------------------------------------------------------- current article shots
+//
+// The file names the articles show today. A shot whose meaning changed gets a new suffix, so an
+// article never points at an image of a screen that no longer exists.
+
+/** Hide every card after the first `count` in the grid holding `needle`, so a page shot stays short. */
+async function keepGridItems(page, needle, count) {
+  const ok = await page.evaluate(
+    (text, n) => {
+      const grid = [...document.querySelectorAll(".Polaris-InlineGrid")].find((g) =>
+        (g.textContent ?? "").includes(text),
+      );
+      if (grid == null) return false;
+      [...grid.children].forEach((item, i) => {
+        if (i >= n) item.style.display = "none";
+      });
+      return true;
+    },
+    needle,
+    count,
+  );
+  if (!ok) throw new Error(`keepGridItems: no grid containing "${needle}"`);
+}
+
+/** Types into the input whose placeholder starts with `placeholder`, as a merchant would. */
+async function typeInto(page, placeholder, text, settle = 3000) {
+  const input = await page.$(`input[placeholder^="${placeholder}"]`);
+  if (input == null) throw new Error(`typeInto: no input with placeholder "${placeholder}…"`);
+  await input.click({ clickCount: 3 });
+  await page.keyboard.type(text, { delay: 50 });
+  await sleep(settle);
+}
+
+/** Opens Create new design from the Design a label page, on its first step. */
+async function openCreateDialog(page) {
+  await goto(page, "#/app/design_label", 6000);
+  await clickText(page, "button", "Start from scratch", { settle: 3000 });
+  await mark(page, "selector", ".Polaris-Modal-Dialog__Modal");
+}
+
+await stage("dashboard-support", async () => {
+  await setWindow(page, 1500);
+  await goto(page, "#/app", 5000);
+  await mark(page, "cardContaining", "Free setup help");
+  await shoot(page, "TroubleshootingPrintingSupportCards-v2.png");
+});
+
+await stage("templates-cards", async () => {
+  await setWindow(page, 1500);
+  await goto(page, "#/app/templates", 6000);
+  await keepGridItems(page, "Design a label", 6);
+  await mark(page, "selector", ".Polaris-Page");
+  await shoot(page, "ChoosingStockSheetsAndRolls-v3.png");
+});
+
+await stage("templates-search", async () => {
+  await setWindow(page, 1500);
+  await goto(page, "#/app/templates", 6000);
+  await typeInto(page, "Search sheets and rolls", "5160", 4000);
+  await keepGridItems(page, "Design a label", 3);
+  // Blur first: a focused field draws its own ring inside the outline.
+  await page.evaluate(() => document.activeElement?.blur());
+  await outline(page, [
+    '.Polaris-TextField:has(input[placeholder^="Search sheets and rolls"])',
+    { text: "Design a label" },
+  ]);
+  await mark(page, "selector", ".Polaris-Page");
+  await shoot(page, "SheetsAndRollsSearch-v3.png");
+});
+
+await stage("create-print-level", async () => {
+  await setWindow(page, 1500);
+  await openCreateDialog(page);
+  await clickText(page, "button,label,[role=button]", "Product", { exact: true, settle: 1500 });
+  await clickText(page, "button", "Next", { exact: true, settle: 3000 });
+  // Open the picker so the shot shows the levels, not just the current one.
+  const opened = await page.evaluate(() => {
+    const field = document.querySelector('.Polaris-Modal-Dialog__Modal [role="combobox"], .Polaris-Modal-Dialog__Modal input');
+    if (field == null) return false;
+    field.click();
+    field.focus();
+    return true;
+  });
+  if (!opened) throw new Error("create-print-level: no Print level field");
+  await sleep(2000);
+  // The open list is an overlay outside the modal, so frame both with a box drawn over them.
+  await page.evaluate(() => {
+    const modal = document.querySelector(".Polaris-Modal-Dialog__Modal").getBoundingClientRect();
+    const pop = [...document.querySelectorAll(".Polaris-PositionedOverlay, [role=listbox], [role=tree]")]
+      .map((n) => n.getBoundingClientRect())
+      .filter((r) => r.height > 20);
+    const top = Math.min(modal.top, ...pop.map((r) => r.top));
+    const bottom = Math.max(modal.bottom, ...pop.map((r) => r.bottom));
+    const holder = document.createElement("div");
+    holder.id = "shot-frame";
+    Object.assign(holder.style, {
+      position: "fixed",
+      left: `${modal.left}px`,
+      top: `${top}px`,
+      width: `${modal.width}px`,
+      height: `${bottom - top}px`,
+      pointerEvents: "none",
+    });
+    document.body.appendChild(holder);
+  });
+  await mark(page, "selector", "#shot-frame");
+  await shoot(page, "CreateDesignPrintLevel.png");
+});
+
+await stage("create-size", async () => {
+  await setWindow(page, 1500);
+  await openCreateDialog(page);
+  await clickText(page, "button", "Next", { exact: true, settle: 3000 });
+  await clickText(page, "button", "Next", { exact: true, settle: 5000 });
+  await mark(page, "selector", ".Polaris-Modal-Dialog__Modal");
+  await shoot(page, "CreateDesignSizeStep-v3.png");
+});
+
+await stage("editor-start", async () => {
+  await setWindow(page, 860);
+  await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
+  // The toolbar has no class of its own: it is the Box that holds the Text button.
+  const tagged = await page.evaluate(() => {
+    const text = [...document.querySelectorAll("button")].find((b) => b.textContent.trim() === "Text");
+    const box = text?.closest(".Polaris-Box");
+    if (box == null) return false;
+    box.setAttribute("data-toolbar", "1");
+    return true;
+  });
+  if (!tagged) throw new Error("editor-start: no toolbar around the Text button");
+  await outline(page, ["[data-toolbar]"]);
+  await mark(page, "selector", ".label-harness-editor-container");
+  await shoot(page, "StartHereEditor-v3.png");
+});
+
+await stage("editor-new-text", async () => {
+  await setWindow(page, 860);
+  await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
+  await clickText(page, "button", "Text", { exact: true, settle: 3000 });
+  await hideSection(page, "Shadow");
+  await hideSection(page, "Advanced");
+  await markSidebar(page);
+  await shoot(page, "TextPanelNewText-v3.png");
+});
+
+await stage("editor-image-type", async () => {
+  await setWindow(page, 860);
+  await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
+  await clickText(page, "button", "Image", { exact: true, settle: 3000 });
+  await mark(page, "selector", ".Polaris-Modal-Dialog__Modal");
+  await shoot(page, "ImageTypeDialog-v3.png");
+});
+
+await stage("editor-formula-list", async () => {
+  await setWindow(page, 860);
+  await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
+  // A new text box, so the panel shows the field the article inserts rather than store data.
+  await clickText(page, "button", "Text", { exact: true, settle: 3000 });
+  await hideSection(page, "Shadow");
+  await hideSection(page, "Advanced");
+  const editor = await page.$(".label-harness-sidebar-properties .ProseMirror");
+  if (editor == null) throw new Error("editor-formula-list: no text box in the panel");
+  await editor.click();
+  await page.keyboard.down("Meta");
+  await page.keyboard.press("a");
+  await page.keyboard.up("Meta");
+  await page.keyboard.press("Backspace");
+  await page.keyboard.type("@Price", { delay: 80 });
+  await sleep(1500);
+  await page.keyboard.press("Enter");
+  await sleep(1000);
+  await page.keyboard.type("$", { delay: 80 });
+  await sleep(2000);
+  await mark(page, "selector", ".label-harness-editor-container");
+  await shoot(page, "FormulasFunctionList-v3.png");
+});
+
+await stage("editor-size-range", async () => {
+  await setWindow(page, 860);
+  await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
+  await clickText(page, "button", "Text", { exact: true, settle: 3000 });
+  await hideSection(page, "Shadow");
+  await hideSection(page, "Advanced");
+  const ticked = await page.evaluate(() => {
+    const label = [...document.querySelectorAll(".label-harness-sidebar-properties label")].find(
+      (l) => (l.textContent ?? "").trim() === "Size range",
+    );
+    const box = label?.querySelector("input[type=checkbox]") ?? label?.control;
+    if (box == null) return false;
+    if (!box.checked) box.click();
+    return true;
+  });
+  if (!ticked) throw new Error("editor-size-range: no Size range checkbox");
+  await sleep(1500);
+  await outline(page, [{ text: "Size range", within: ".label-harness-sidebar-properties label" }]);
+  await markSidebar(page);
+  await shoot(page, "FlexRegionsSizeRange-v3.png");
+});
+
+await stage("editor-barcode-content", async () => {
+  await setWindow(page, 860);
+  await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
+  // A new barcode shows the default Content a merchant starts from.
+  await clickText(page, "button", "Barcode", { exact: true, settle: 3000 });
+  await hideSection(page, "Advanced");
+  await markSidebar(page);
+  await shoot(page, "AddingBarcodesSidebar-v4.png");
+});
+
+await stage("editor-qr-content", async () => {
+  await setWindow(page, 860);
+  await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
+  await clickText(page, "button", "QR Code", { exact: true, settle: 3000 });
+  await hideSection(page, "Advanced");
+  await markSidebar(page);
+  await shoot(page, "AddingQrCodesSidebar-v4.png");
+});
+
+await stage("print-design-card", async () => {
+  await setWindow(page, 1500);
+  await printFilterFromStore();
+  await page.evaluate(() => {
+    const cbs = [...document.querySelectorAll('tbody input[type="checkbox"]')];
+    cbs[0]?.click();
+    cbs[1]?.click();
+  });
+  await sleep(2500);
+  await keepRows(page, 4);
+  await page.evaluate(() => document.activeElement?.blur());
+  await outline(page, [{ text: "Set Quantity" }, 'tbody .Polaris-TextField:has(input[type="number"])']);
+  await mark(page, "selector", ".Polaris-Page");
+  await shoot(page, "PrintingLabelsPage-v3.png");
+});
+
 // ------------------------------------------------------------------- probes
 //
 // None of these run unless you name one. See `probe` above for what they are for.
@@ -822,9 +1088,9 @@ async function dumpDesignList(page, hash, label) {
     };
     return {
       editButtons: document.querySelectorAll("button").length,
-      editCount: [...document.querySelectorAll("button")].filter(
-        (b) => (b.textContent ?? "").trim() === "Edit",
-      ).length,
+      editLabels: [...document.querySelectorAll("button[aria-label^='Edit ']")].map((b) =>
+        b.getAttribute("aria-label"),
+      ),
       perHeading: [...document.querySelectorAll("h3,h4")].map((h) => {
         const card = climb(h);
         const edits = [...(card ?? document).querySelectorAll("button")].filter(

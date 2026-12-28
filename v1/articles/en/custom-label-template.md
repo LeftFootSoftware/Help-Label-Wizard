@@ -21,18 +21,19 @@ If your sheet or roll is not in **Sheets and rolls**, add its measurements once 
 1. Choose the **Shape**, then type **Label Length** and **Label Height**.
 2. Under **Table Layout**, type the number of **Rows** and **Columns**. **Labels per Sheet** fills in by itself.
 3. Under **Spacing**, type the **Horizontal** and **Vertical** gaps between labels.
-4. Under **Margins**, type **Top**, **Bottom**, **Left** and **Right**.
+4. Under **Margins**, type the smallest **Top**, **Bottom**, **Left** and **Right** margin your sheet needs, or leave them blank. Label Wizard centres the labels in the space left over.
 5. Check the preview on the right, then choose **Save size**.
 
 ![screenshot:Add custom size window with an empty Name field, Display units in, Sheet selected, Letter paper and Save size greyed out](CustomLabelTemplateForm-v2.png)
 
 ### What happens
 
-Your size is saved in **Sheets and rolls** under the manufacturer **Custom**. Choose **Design a label** on its row to start a design, and pick it when you print.
+Your size is saved in **Sheets and rolls** under the manufacturer **Custom**. Choose **Design a label** on its card to start a design, and pick it when you print.
 
 ### If something goes wrong
 
-- **Save size stays grey:** the form is not complete yet. Fill in every field, starting with **Name**.
+- **Save size stays grey:** fill in **Name**, the label size, **Rows** and **Columns**. If the preview shows red areas, the labels run off the sheet. Choose **Auto Adjust to Fit**, or reduce the gaps or rows.
+- **"The custom size could not be saved":** your size was not saved. Choose **Save size** again.
 - **Labels print shifted on the sheet:** measure the margins and gaps again, then check the scale in your print dialog. See [Fix common printing problems](/category/account-troubleshooting/troubleshooting-printing).
 
 ### Related articles

@@ -10,7 +10,7 @@ Label Wizard prints the barcodes and SKUs already on your products; it does not 
 ### Print your SKU as the barcode
 
 1. Open your design and select the barcode on the canvas.
-2. In **Field**, choose **SKU**.
+2. In **Content**, delete the barcode field, type **@** and choose **Variant.SKU**.
 3. In **Format**, choose **Code 128**.
 4. In the **Variant** panel, check a few products.
 5. Choose **Save** in the **Unsaved changes** bar.
@@ -42,7 +42,7 @@ A product without a barcode still prints. Its name, price and SKU print, and the
 
 ### If something goes wrong
 
-- **The Barcode column on the print page is empty for a variant:** that variant has no barcode in Shopify.
+- **A variant's label prints no bars:** that variant has no barcode in Shopify. Preview it in the editor: the barcode shows faint grey and does not print.
 - **Some SKU labels print without bars:** those variants have no SKU. Add one in Shopify. The app does not warn you at print, and if the barcode is the only thing on the design, the label prints blank.
 - **Two products scan as the same item:** they share a SKU or barcode. Give each variant its own code.
 

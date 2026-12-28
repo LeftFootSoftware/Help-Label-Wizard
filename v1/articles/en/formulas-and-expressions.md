@@ -1,6 +1,6 @@
 ## Format values with formulas
 
-A formula changes how a product field prints, for example a price with a dollar sign. Insert the formula from the list, then insert the field inside it with **@**.
+A formula changes how a product field prints, for example a price with your store's currency symbol. Insert the field with **@**, then type **$** right after it and pick the formula.
 
 ### Before you start
 
@@ -10,16 +10,20 @@ A formula changes how a product field prints, for example a price with a dollar 
 ### Insert a formula
 
 1. Select the text element and click inside its text box.
-2. Choose **Formula**, or type **$**. The list of formulas opens.
-3. Choose a formula, for example **$MONEY()**.
-4. With the cursor between the brackets, type **@** and choose the field, for example **Variant.Price**.
+2. Type **@** and choose the field, for example **Variant.Price**.
+3. Right after the field, type **$**. The list of formulas opens.
+4. Choose a formula, for example **$MONEY()**. The field moves inside the formula.
 5. In the **Variant** panel, choose a product and check the preview.
 
-![screenshot:Text panel with $ typed in the text box and the formula list open, starting with $COALESCE(), $IF(), $UPPER() and $LOWER()](FormulasFunctionList-v2.png)
+![screenshot:Text panel with $ typed after the Variant.Price field and the formula list open, starting with $COALESCE(), $JOIN(), $IF() and $UPPER()](FormulasFunctionList-v3.png)
+
+A formula that needs more than the field, such as **$LEFT()**, opens the **Formula** window. Finish it there: the window shows what it prints, for example "Prints: $32.00". Then choose **Save**.
+
+You can also choose **Formula** in the toolbar to write a formula in the **Formula** window.
 
 ### What happens
 
-The text box shows the formula with the field highlighted inside it. The canvas shows the result, for example **$32.00**.
+The formula shows as one block in the text box. The canvas shows the result, for example **$32.00**. To change a formula, click it.
 
 ### Add words around a formula
 
@@ -29,13 +33,14 @@ To hide the whole line when the field is empty, tick **Hide when empty**. See [P
 
 ### Formulas in the list
 
-The list holds: **$COALESCE()**, **$IF()**, **$UPPER()**, **$LOWER()**, **$TITLE()**, **$TRIM()**, **$LEFT()**, **$MID()**, **$TRUNCATE()**, **$ADD()**, **$NUMBER()**, **$ROUND()**, **$MONEY()**, **$DATE()**, **$TODAY()** and **$DATEADD()**.
+The list holds: **$COALESCE()**, **$JOIN()**, **$IF()**, **$UPPER()**, **$LOWER()**, **$TITLE()**, **$TRIM()**, **$LEFT()**, **$MID()**, **$BEFORE()**, **$AFTER()**, **$TRUNCATE()**, **$ADD()**, **$NUMBER()**, **$ROUND()**, **$MONEY()**, **$DATE()**, **$TODAY()** and **$DATEADD()**.
 
-**$MONEY()** formats a number as a price with a dollar sign, a thousands comma and two decimals: 2629.95 prints as "$2,629.95".
+**$MONEY()** formats a number as a price in your store's currency, or the order's currency on order labels, with two decimals: 2629.95 prints as "$2,629.95" in a US store. To use another currency, add its code: **$MONEY(@Variant.Price, "EUR")**.
 
 ### If something goes wrong
 
-- **A red message says "Disallowed expression node: MemberExpression. It will print blank.":** the field name inside the formula was typed by hand. Delete it, type **@** and choose the field from the list.
+- **The text box says "The formula … can't print":** the message gives the reason. Click the formula to fix it. A field name typed by hand is a common cause: delete it, type **@** and choose the field from the list.
+- **The Formula window says "This can't be used":** the formula has a mistake near the text it names. Fix it, or choose **Cancel**.
 - **The label prints the words "Variant.Price":** the field name was typed as plain text, outside a formula and without **@**. Delete it and insert the field with **@**.
 - **The result is blank for some products:** those products have no value in that field. That is expected; tick **Hide when empty** if the line should disappear.
 

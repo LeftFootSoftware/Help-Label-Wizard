@@ -4,21 +4,27 @@ Print labels for one product, or one variant, straight from its page in your Sho
 
 ### Before you start
 
-- A saved design. See [Create a label design](/category/designing-labels/create-label-design).
+- A saved design that prints **One label per variant**. See [Create a label design](/category/designing-labels/create-label-design).
 
 ### Print from a product or variant page
 
 1. In your Shopify admin, open **Products** and open the product. For one variant, open that variant's page.
 2. Choose **More actions**, then **Print labels**.
-3. In **Print labels**, check the **Design**. It starts at the design you used last.
+3. In **Print labels**, check the **Design**. It starts at the design you last printed for this product, or at **Select design** if you haven't printed it before.
 4. Choose **Print labels**. The **Print labels** page opens in a new browser tab. From a product page, all the product's variants are ticked, and each row's count follows your **Default print quantity** setting.
 5. Check the counts, choose your sheet or roll and print, as for any print. See [Print barcode labels for your products and variants](/category/printing/printing-labels).
 
 ![screenshot:Print labels dialog on a product page with Design set to Product barcode label, Close and Print labels](ProductPagePrintModal-v2.png)
 
+### Print from the Products list
+
+1. In **Products**, tick the products you want. You can select up to 100.
+2. Choose **More actions**, then **Print labels**.
+3. In **Print labels for N products**, choose the **Design**, then choose **Print labels**.
+
 ### Other Label Wizard items on the page
 
-- **More actions** also has **Edit label design**.
+- **More actions** also has **Edit label design** when the product already has a design.
 - **+ Block** in the page's **Blocks** section offers **View design (product)** on a product page and **View design** on a variant page.
 
 **More actions** also lists items from other apps, such as **Create barcodes** and **Print barcode labels** (Shopify's Retail Barcode Labels) and **Assign GTIN/EAN/UPC** (GS1 Assistant). The order of the items can change, so look for the name.

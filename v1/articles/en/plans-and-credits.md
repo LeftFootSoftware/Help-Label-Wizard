@@ -71,7 +71,7 @@ There is no free trial. Start Free is $0 a month, and your first 20 labels every
 1. Open **Settings**.
 2. Find **Account Information**. It shows your plan and billing.
 
-While you design or print, the top of the page shows **Remaining Credits**.
+While you design or print, the top of the page shows your usage. On Start Free it shows **Label Generations this cycle**, with how many labels you have printed and their cost. On Unlimited it shows **Remaining Credits: Unlimited**.
 
 ### Change your plan
 

@@ -11,13 +11,13 @@ Add a barcode that prints each variant's own barcode or SKU, so every label scan
 
 1. Open the design and choose **Add object**, then **Barcode**.
 2. Select the barcode on the canvas. The **Barcode** panel opens.
-3. In **Field**, choose **Barcode** to print each variant's barcode, or **SKU** to print its SKU.
+3. **Content** already holds **Variant.Barcode**, each variant's barcode. To print the SKU instead, delete it, choose **Attribute** and pick **Variant.SKU**.
 4. Leave **Format** at **Automatic**, unless a retailer asks for a specific symbol.
 5. Drag the corner handles to make the barcode as wide as the label allows.
 6. In the **Variant** panel, check a few products.
 7. Choose **Save** in the **Unsaved changes** bar.
 
-![screenshot:Barcode panel for Canvas Tote - Natural: Field Barcode, Value 05065023978496, Format Automatic, Bar height 50](AddingBarcodesSidebar-v3.png)
+![screenshot:Barcode panel for a new barcode: Content holding Variant.Barcode, Format Automatic, Bar height 50, and the Style section](AddingBarcodesSidebar-v4.png)
 
 ### What happens
 
@@ -25,11 +25,12 @@ Add a barcode that prints each variant's own barcode or SKU, so every label scan
 
 ### Choose where the code comes from
 
-- **Barcode:** the variant's barcode in Shopify. If a variant has more than one, the first one prints; there is no setting to pick another.
-- **SKU:** the variant's SKU. Set **Format** to **Code 128**, which takes letters, digits and dashes.
-- **Static text:** the same code on every label. Type it in the **Static text** box.
+- **Variant.Barcode:** the variant's barcode in Shopify. If a variant has more than one, the first one prints. To print a barcode of a particular type, insert it from **Attribute**, for example **Variant.Barcode(UPC)**.
+- **Variant.SKU:** the variant's SKU. Set **Format** to **Code 128**, which takes letters, digits and dashes.
+- **Fixed code:** the same code on every label. Type it straight into **Content**.
+- **Metafield:** a code kept in a metafield, such as an FNSKU. Insert the metafield in **Content** with **Attribute**.
 
-**Field** has no option for metafields. A code kept in a metafield, such as an FNSKU, prints only as text. To print it as bars, store it in the variant's barcode or SKU.
+New barcodes on other labels start differently: **Product.URL** on product labels, **Order.Number** on order labels, and empty on customer labels.
 
 ### Choose a format
 
@@ -46,9 +47,9 @@ Add a barcode that prints each variant's own barcode or SKU, so every label scan
 
 ### If something goes wrong
 
-- **The editor shows a faint grey barcode:** the product in the **Variant** panel has no value in the chosen field. Its label prints with that space empty. Add the barcode or SKU in Shopify.
+- **The editor shows a faint grey barcode:** the product in the **Variant** panel has no value in the field in **Content**. Its label prints with that space empty. Add the barcode or SKU in Shopify.
 - **Many of your products have no barcode:** see [My products have no barcodes: what now?](/category/account-troubleshooting/products-without-barcodes)
-- **The wrong one of two barcodes prints:** Label Wizard prints the variant's first barcode.
+- **The wrong one of two barcodes prints:** **Variant.Barcode** prints the first one. Insert the barcode by type instead, for example **Variant.Barcode(UPC)**.
 - **The barcode does not scan:** make it wider, keep clear space on both sides, and print one test label. See [Get sharp, scannable barcodes](/category/account-troubleshooting/print-quality-dpi).
 
 ### Related articles

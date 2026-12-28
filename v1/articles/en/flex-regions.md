@@ -11,13 +11,13 @@ Print long product names in full: give the name a box that can wrap, and let the
 
 1. Select the text element that holds the product name.
 2. Drag its corner handles so the box is as wide as the label allows and tall enough for two or three lines.
-3. Under **Style**, tick **Size range**.
+3. In the **Text** section, under the text box, tick **Size range**.
 4. Set **Min** to a small size, for example 6. A long name never shrinks below this.
 5. Set **Max** to the size you want for short names.
 6. In the **Variant** panel, choose your longest product and check the canvas.
 7. Choose **Save** in the **Unsaved changes** bar.
 
-![screenshot:Text panel Style section: Font family Arial, and Font size with Size range ticked, Min 12 and Max 24](FlexRegionsSizeRange-v2.png)
+![screenshot:Text section with the formatting toolbar, and Size range ticked under the text box with Min 12 and Max 24](FlexRegionsSizeRange-v3.png)
 
 ### What happens
 

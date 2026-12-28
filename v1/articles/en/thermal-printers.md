@@ -35,7 +35,7 @@ In **Sheets and rolls**, choose **Add custom** and set **Sheet or roll** to **Co
 
 - **The hint says "This label is small, so it will print at 600 DPI":** the DPI is set to 300. Choose **203 DPI** for a thermal printer.
 - **The label prints small on a large page, or across several labels:** the paper size in your printer's dialog does not match the label. Set it to the label size.
-- **No roll is offered at your design's size:** add your roll with **Add custom**, as above.
+- **The roll prints several labels across:** in **Sheet or roll**, choose the **Continuous Feed** entry at your label's size. Label Wizard always offers one, with one label across.
 
 ### Related articles
 

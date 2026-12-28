@@ -10,19 +10,19 @@ Print price tags that show each product's price, and a struck-through "Was" pric
 ### Add the price
 
 1. Open the design and choose **Add object**, then **Text**.
-2. Click inside the text box, choose **Formula** and pick **$MONEY()**.
-3. With the cursor between the brackets, type **@** and choose **Variant.Price**.
-4. Under **Style**, set a larger **Font size** (if **Size range** is ticked, raise its **Max** too) and choose bold in **Font style**.
+2. Click inside the text box, type **@** and choose **Variant.Price**.
+3. Right after it, type **$** and choose **$MONEY()**. The price moves inside the formula.
+4. In the toolbar under the text box, raise the size and choose **Bold**. If **Size range** is ticked, raise its **Max** too.
 
-The tag now shows the price with a dollar sign, for example **$32.00**.
+The tag now shows the price in your store's currency, for example **$32.00**.
 
 ### Add the "Was" price for sale items
 
 1. Choose **Add object**, then **Text**.
 2. Click inside the new text box and type **Was** followed by a space.
-3. Choose **Formula**, pick **$MONEY()**, then type **@** between the brackets and choose **Variant.CompareAtPrice**.
+3. Type **@** and choose **Variant.CompareAtPrice**, then type **$** right after it and choose **$MONEY()**.
 4. Tick **Hide when empty**.
-5. Under **Style**, in **Font style**, choose strikethrough (the third button).
+5. Select the price, then choose **Strikethrough** (the third button) in the toolbar.
 6. In the **Variant** panel, check one product that is on sale and one that is not.
 7. Choose **Save** in the **Unsaved changes** bar.
 
@@ -34,10 +34,10 @@ Products with a compare-at price print the struck-through "Was" price above or b
 
 ### If something goes wrong
 
-- **The price prints without a dollar sign, such as 2629.95:** the plain **Variant.Price** field prints the bare number. Put it inside **$MONEY()**, which adds the sign and the thousands comma.
-- **A red message says the formula "cannot be evaluated":** the field name was typed by hand. Delete it, type **@** and choose the field from the list.
+- **The price prints without a currency symbol, such as 2629.95:** the plain **Variant.Price** field prints the bare number. Put it inside **$MONEY()**, which adds the symbol and the thousands separator.
+- **The text box says the formula "can't print":** click the formula and fix what the message names. A field name typed by hand is a common cause: delete it, type **@** and choose the field from the list.
 - **"Was" prints on products that are not on sale:** tick **Hide when empty** on the "Was" text.
-- **You sell in a currency other than dollars:** **$MONEY()** prints a dollar sign. Type your currency symbol in the text box instead, then insert **@Variant.Price** after it. The price then prints without a thousands comma.
+- **You want a different currency from your store's:** add the code inside the brackets, for example **$MONEY(@Variant.Price, "EUR")**.
 
 ### Related articles
 
