@@ -37,6 +37,10 @@ In **Sheets and rolls**, choose **Add custom** and set **Sheet or roll** to **Co
 - **The label prints small on a large page, or across several labels:** the paper size in your printer's dialog does not match the label. Set it to the label size.
 - **The roll prints several labels across:** in **Sheet or roll**, choose the **Continuous Feed** entry at your label's size. Label Wizard always offers one, with one label across.
 
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
+
 ### Related articles
 
 - [Which label stock and printer do I need?](/category/getting-started/choosing-label-stock)

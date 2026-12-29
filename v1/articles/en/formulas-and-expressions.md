@@ -1,6 +1,6 @@
 ## Format values with formulas
 
-A formula changes how a product field prints, for example a price with your store's currency symbol. Insert the field with **@**, then type **$** right after it and pick the formula.
+A formula changes how a field prints, such as a price with your currency symbol. Insert the field with **@**, type **$** after it, and pick the formula.
 
 ### Before you start
 
@@ -43,6 +43,10 @@ The list holds: **$COALESCE()**, **$JOIN()**, **$IF()**, **$UPPER()**, **$LOWER(
 - **The Formula window says "This can't be used":** the formula has a mistake near the text it names. Fix it, or choose **Cancel**.
 - **The label prints the words "Variant.Price":** the field name was typed as plain text, outside a formula and without **@**. Delete it and insert the field with **@**.
 - **The result is blank for some products:** those products have no value in that field. That is expected; tick **Hide when empty** if the line should disappear.
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 

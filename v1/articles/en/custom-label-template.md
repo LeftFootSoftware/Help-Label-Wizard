@@ -36,6 +36,10 @@ Your size is saved in **Sheets and rolls** under the manufacturer **Custom**. Ch
 - **"The custom size could not be saved":** your size was not saved. Choose **Save size** again.
 - **Labels print shifted on the sheet:** measure the margins and gaps again, then check the scale in your print dialog. See [Fix common printing problems](/category/account-troubleshooting/troubleshooting-printing).
 
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
+
 ### Related articles
 
 - [Which label stock and printer do I need?](/category/getting-started/choosing-label-stock)

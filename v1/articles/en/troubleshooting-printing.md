@@ -8,7 +8,7 @@ Find the problem you see below, follow its steps, and print again. If nothing he
 - **A date, web address or page number such as "1/1" prints on the page** (browser headers and footers): see *Extra text prints on the page* below.
 - **A label prints with no barcode** (the variant has no barcode in Shopify): see *A label prints without its barcode* below.
 - **A barcode does not scan** (size or barcode format): see *Barcode will not scan* below.
-- **A price prints blank or with no currency sign** (the field was typed, not inserted): see *A price or formula prints blank* below.
+- **A price prints as words such as "Variant.Price", or with no currency sign** (the field was typed by hand, or is not inside **$MONEY()**): see *A price or formula prints blank* below.
 - **A PDF downloads when you expected the print dialog, or the reverse** (the **When you print** setting): see *The print dialog does not open* below.
 - **Customer access needed, or a customer's email or phone is missing** (customer permission): see *Customer fields are blocked or blank* below.
 
@@ -39,9 +39,9 @@ The used positions stay blank, and labels start at the first free position. Choo
 1. Confirm you selected the same sheet in **Sheet or roll** as your physical stock.
 2. In the browser print dialog, set scale to **100%** and margins to **None**.
 3. Load the sheet according to your printer tray guides.
-4. Print one test page on plain paper, hold it against a label sheet, and check the fit before a large run.
+4. Print one label on plain paper: set its quantity to **1**, so the test uses one label credit. Hold the page against a label sheet and check the fit before a large run.
 
-If you download a PDF instead of using the print dialog, set the same scale and margins in the program you print the PDF from. See [Get sharp, scannable barcodes](/category/account-troubleshooting/print-quality-dpi).
+If you download a PDF instead of using the print dialog, set the same scale and margins in the program you print the PDF from.
 
 ### Extra text prints on the page
 
@@ -70,7 +70,7 @@ Label Wizard prints the barcodes your products already have. It does not create 
 1. Make the barcode larger on the design. In our tests, a barcode that filled the label decoded where a small one did not.
 2. Choose the barcode format your retailer or scanner expects (UPC, EAN-13, GTIN-14, Code 128 and so on). **Automatic** can pick Code 128 for an 8-digit or 14-digit value.
 3. Print at the DPI that matches your printer: **203** for thermal printers, **300** for laser.
-4. Avoid stretching barcodes unevenly.
+4. Make the barcode as wide as the label allows, and keep clear space on both sides.
 5. Print a sample and test it with your scanner.
 
 See [Add a barcode](/category/designing-labels/adding-barcodes).

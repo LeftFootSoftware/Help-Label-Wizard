@@ -5,7 +5,7 @@ Print the same number of labels for every product that matches your filters, acr
 ### Before you start
 
 - A saved design at your label size that prints **One label per variant**. **Print All** always prints one label per variant. See [Create a label design](/category/designing-labels/create-label-design).
-- Enough credits, or the Unlimited plan, for a large run. See [How do plans and label credits work?](/category/getting-started/plans-and-credits)
+- Know the cost of a large run. On Start Free, labels after the first 20 in each 30-day cycle are charged per label. See [Label Wizard pricing: plans, label credits, cancelling and refunds](/category/getting-started/plans-and-credits)
 
 ### Print every product
 
@@ -26,11 +26,15 @@ Each label uses one credit, so work out the total before you choose **Print All*
 
 ### If something goes wrong
 
-- **The run includes products you do not want:** choose **Cancel**, then narrow the list with search or filters before **Select all**.
+- **The run includes products you do not want:** choose **Cancel**, then narrow the list with search or filters before you choose **Select all matching products**.
 - **You need different counts per product:** choose **Undo** next to "All matching products selected", then set counts row by row or with **Set Quantity**. See [Set how many labels print](/category/printing/label-quantities).
 - **A filter hides products you need:** **Product status** offers **Active**, **Archived**, **Draft** and **Unlisted**. Clear it to include every status.
 
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
+
 ### Related articles
 
-- [How do plans and label credits work?](/category/getting-started/plans-and-credits)
+- [Label Wizard pricing: plans, label credits, cancelling and refunds](/category/getting-started/plans-and-credits)
 - [Fix common printing problems](/category/account-troubleshooting/troubleshooting-printing)

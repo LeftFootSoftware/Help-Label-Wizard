@@ -46,6 +46,10 @@ When you print, Label Wizard offers only the sheets and rolls that match your de
 - **A search by size such as 4x6 finds nothing:** choose **Add filter**, then **Shape** and **Size**, or search by part number instead.
 - **Labels on a sheet print out of line:** see [Fix common printing problems](/category/account-troubleshooting/troubleshooting-printing).
 
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
+
 ### Related articles
 
 - [Find your label sheet or roll (Avery, Online Labels, Dymo, Uline)](/category/sheets-rolls-templates/sheets-and-rolls)

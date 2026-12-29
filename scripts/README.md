@@ -6,8 +6,29 @@ one-off script does not put one at the root.
 
 ## capture-screenshots.mjs
 
-Every PNG in `v1/assets/en` came from this script. Re-run it after a UI change rather than
-re-shooting 34 images by hand at inconsistent sizes.
+This script captures most of the images in `v1/assets/en`, but not all of them. Some are captured
+by hand in the live app.
+
+### Replacing a screenshot
+
+**Keep the file name.** The published help centre stores each image name when the article text is
+synced. A replacement with the same name appears about 10 minutes after it reaches `main`. A new
+name stays invisible until the next sync.
+
+After any change, run the check. It needs no app and no install:
+
+```bash
+node scripts/check-help.mjs            # --unused lists the images no article shows
+```
+
+### Images captured by hand
+
+A default run does not write these, so it cannot replace a real screenshot with sample data:
+`StartHereEditor-v3.png`, `PrintingLabelsPage-v3.png`, `FormulasFunctionList-v3.png`,
+`ProductDataFieldList-v2.png`, `DesignGallery.png`, `SidekickCreateButton.png`,
+`PrintingLabelsStockModal-v2.png`.
+
+Stages that write only unused files also run only when named.
 
 It is read-only against the store: it opens designs, selects objects and fills in forms, but never
 saves or deletes, and it discards the editor's unsaved changes when prompted.

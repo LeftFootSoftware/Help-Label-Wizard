@@ -41,6 +41,10 @@ These results come from decoding test PDFs with barcode software. A phone or sca
 - **The digits are too small to read:** raise **Font size** in the barcode's **Style**, or print at 600 DPI.
 - **The labels are shifted on the sheet:** see [Fix common printing problems](/category/account-troubleshooting/troubleshooting-printing).
 
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
+
 ### Related articles
 
 - [Set up a thermal or roll printer](/category/sheets-rolls-templates/thermal-printers)

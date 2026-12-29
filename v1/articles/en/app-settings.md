@@ -10,7 +10,7 @@ Changes save as soon as you make them. There is no Save button on this page.
 
 ### Account Information
 
-Shows your plan and billing, with a **Change plan** button. See [How do plans and label credits work?](/category/getting-started/plans-and-credits)
+Shows your plan and billing, with a **Change plan** button. See [Label Wizard pricing: plans, label credits, cancelling and refunds](/category/getting-started/plans-and-credits)
 
 ### Language and units
 
@@ -31,7 +31,11 @@ Shows your plan and billing, with a **Change plan** button. See [How do plans an
 - **The print page starts with 0 labels for some products:** **Inventory on hand** uses your stock count, so items with no stock start at 0. Type a quantity, or switch to **1 label per product**.
 - **Nothing seems to happen when you print:** with **Download a PDF**, the file goes to your downloads. Open it and print from there.
 
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
+
 ### Related articles
 
 - [Print barcode labels for your products and variants](/category/printing/printing-labels)
-- [How do plans and label credits work?](/category/getting-started/plans-and-credits)
+- [Label Wizard pricing: plans, label credits, cancelling and refunds](/category/getting-started/plans-and-credits)

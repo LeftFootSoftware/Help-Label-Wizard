@@ -1,8 +1,7 @@
 /**
  * Captures the screenshots used by the help articles, into `v1/assets/en`.
  *
- * Every shot in this repo came from here, so a re-shoot after a UI change is a re-run rather than
- * 34 manual captures at inconsistent sizes. It drives the Label Wizard label harness in headless
+ * Most shots come from here; the rest are captured by hand (see the README). It drives the Label Wizard label harness in headless
  * Chrome; see `scripts/README.md` for what has to be running first.
  *
  * Any store will do, including an empty development one. Nothing below names a design, product or
@@ -340,6 +339,14 @@ async function stage(name, fn) {
 }
 
 /**
+ * A capture stage that runs only when named. Either no article shows the file it writes, or the
+ * published file was captured in the live app and a harness run would replace it with sample data.
+ */
+async function namedOnly(name, fn) {
+  if (requested.includes(name)) await runStage(name, fn);
+}
+
+/**
  * A diagnostic stage, which takes no screenshots and only runs when named.
  *
  * These dump the shape of the markup a nearby capture stage depends on: card sizes and headings,
@@ -372,7 +379,7 @@ await sleep(2500);
 
 // ------------------------------------------------------------------- dashboard
 
-await stage("dashboard", async () => {
+await namedOnly("dashboard", async () => {
   await setWindow(page, 1500);
   await goto(page, "#/app", 5000);
   await mark(page, "gridContaining", "Book a 30-minute call");
@@ -381,7 +388,7 @@ await stage("dashboard", async () => {
 
 // ------------------------------------------------------------------- gallery
 
-await stage("gallery", async () => {
+await namedOnly("gallery", async () => {
   await setWindow(page, 1500);
   await goto(page, "#/app/library", 9000);
   await mark(page, "cardContaining", "Use this design");
@@ -402,7 +409,7 @@ await stage("gallery", async () => {
 
 // ------------------------------------------------------------------- templates
 
-await stage("templates", async () => {
+await namedOnly("templates", async () => {
   await setWindow(page, 1500);
   await goto(page, "#/app/templates", 5000);
   await keepRows(page, 9);
@@ -414,7 +421,7 @@ await stage("templates", async () => {
   await shoot(page, "SheetsAndRollsDesignAction.png");
 });
 
-await stage("templates-filter", async () => {
+await namedOnly("templates-filter", async () => {
   await setWindow(page, 1500);
   await goto(page, "#/app/templates", 5000);
   await clickText(page, "button", "Manufacturer", { exact: true, settle: 2500 });
@@ -423,7 +430,7 @@ await stage("templates-filter", async () => {
   await shoot(page, "ChoosingStockSheetsAndRolls.png");
 });
 
-await stage("custom-template", async () => {
+await namedOnly("custom-template", async () => {
   // Tall window so the form fits without the modal's own scrollbar clipping a field mid-row.
   await setWindow(page, 2400);
   await goto(page, "#/app/templates", 5000);
@@ -434,7 +441,7 @@ await stage("custom-template", async () => {
 
 // ------------------------------------------------------------------- settings
 
-await stage("settings", async () => {
+await namedOnly("settings", async () => {
   await setWindow(page, 1500);
   await goto(page, "#/app/settings", 3500);
   await mark(page, "cardWithHeading", "Print resolution");
@@ -447,7 +454,7 @@ await stage("settings", async () => {
 
 // ------------------------------------------------------------------- design a label
 
-await stage("design-label", async () => {
+await namedOnly("design-label", async () => {
   await setWindow(page, 1500);
   await goto(page, "#/app/design_label", 6000);
   await mark(page, "selector", ".Polaris-ShadowBevel");
@@ -471,14 +478,14 @@ await stage("design-label", async () => {
 
 // ------------------------------------------------------------------- editor
 
-await stage("editor-basics", async () => {
+await namedOnly("editor-basics", async () => {
   await setWindow(page, 860);
   await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
   await mark(page, "selector", ".label-harness-editor-container");
   await shoot(page, "LabelEditorBasicsCanvas.png");
 });
 
-await stage("editor-variant", async () => {
+await namedOnly("editor-variant", async () => {
   await setWindow(page, 860);
   await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
   // Move off the first variant so the preview is visibly tracking the picker rather than just
@@ -489,7 +496,7 @@ await stage("editor-variant", async () => {
   await shoot(page, "DynamicProductDataVariantPreview.png");
 });
 
-await stage("editor-text", async () => {
+await namedOnly("editor-text", async () => {
   await setWindow(page, 860);
   await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
   await selectObject(page, { type: "LabelWizardTextBox" });
@@ -500,7 +507,7 @@ await stage("editor-text", async () => {
   await shoot(page, "FormulasAndExpressionsEditor.png");
 });
 
-await stage("editor-attribute", async () => {
+await namedOnly("editor-attribute", async () => {
   await setWindow(page, 860);
   await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
   await selectObject(page, { type: "LabelWizardTextBox" });
@@ -510,7 +517,7 @@ await stage("editor-attribute", async () => {
   await shoot(page, "DynamicProductDataInsert.png");
 });
 
-await stage("editor-barcode", async () => {
+await namedOnly("editor-barcode", async () => {
   await setWindow(page, 860);
   await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
   await selectObject(page, { type: "LabelWizardBarcode" });
@@ -519,7 +526,7 @@ await stage("editor-barcode", async () => {
   await shoot(page, "AddingBarcodesSidebar.png");
 });
 
-await stage("editor-image", async () => {
+await namedOnly("editor-image", async () => {
   await setWindow(page, 860);
   await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
   await selectObject(page, { type: "LabelWizardImage" });
@@ -528,7 +535,7 @@ await stage("editor-image", async () => {
   await shoot(page, "ImagesAndShapesImageSidebar.png");
 });
 
-await stage("editor-qr", async () => {
+await namedOnly("editor-qr", async () => {
   await setWindow(page, 860);
   await openDesign(page, SAMPLES_ROUTE, SAMPLES.qr);
   await selectObject(page, { type: "QR" });
@@ -537,14 +544,14 @@ await stage("editor-qr", async () => {
   await shoot(page, "AddingQrCodesSidebar.png");
 });
 
-await stage("editor-shapes", async () => {
+await namedOnly("editor-shapes", async () => {
   await setWindow(page, 860);
   await openDesign(page, SAMPLES_ROUTE, SAMPLES.shapes);
   await mark(page, "selector", ".label-harness-viewport");
   await shoot(page, "ImagesAndShapesOnCanvas.png");
 });
 
-await stage("editor-flex", async () => {
+await namedOnly("editor-flex", async () => {
   await setWindow(page, 860);
   await openDesign(page, SAMPLES_ROUTE, SAMPLES.flex);
   await selectObject(page, { type: "Flex" });
@@ -568,7 +575,7 @@ await stage("editor-unsaved", async () => {
 
 // ------------------------------------------------------------------- print
 
-await stage("print-page", async () => {
+await namedOnly("print-page", async () => {
   await setWindow(page, 1500);
   await goto(page, "#/app/printlabels", 7000);
   await keepRows(page, 5);
@@ -635,7 +642,7 @@ async function printFilterFromStore() {
   return found;
 }
 
-await stage("print-filtered", async () => {
+await namedOnly("print-filtered", async () => {
   await setWindow(page, 1500);
   const filter = await printFilterFromStore();
   console.log(`      filtering to: ${filter.productTitle} (${filter.label})`);
@@ -654,7 +661,7 @@ await stage("print-filtered", async () => {
   await shoot(page, "AdminBlocksPrintFiltered.png");
 });
 
-await stage("print-select", async () => {
+await namedOnly("print-select", async () => {
   await setWindow(page, 1500);
   await goto(page, "#/app/printlabels", 7000);
   await page.evaluate(() => {
@@ -668,7 +675,7 @@ await stage("print-select", async () => {
   await shoot(page, "LabelQuantitiesRowEdit.png");
 });
 
-await stage("print-all", async () => {
+await namedOnly("print-all", async () => {
   await setWindow(page, 1500);
   await goto(page, "#/app/printlabels", 7000);
   await clickText(page, "button", "Select all", { settle: 3000 });
@@ -730,19 +737,19 @@ async function pickStock(query) {
   await sleep(4000);
 }
 
-await stage("print-modal", async () => {
+await namedOnly("print-modal", async () => {
   await openStockModal();
   await shoot(page, "PrintingLabelsStockModal.png");
 });
 
-await stage("print-modal-sheet", async () => {
+await namedOnly("print-modal-sheet", async () => {
   await openStockModal();
   await setStock({ manufacturer: "Avery", size: "Letter" });
   await pickStock("5");
   await shoot(page, "ChoosingStockPrintPicker.png");
 });
 
-await stage("print-modal-roll", async () => {
+await namedOnly("print-modal-roll", async () => {
   await openStockModal();
   await setStock({ size: "Continuous Feed", dpi: "203 DPI" });
   await pickStock("2");
@@ -867,7 +874,7 @@ await stage("create-size", async () => {
   await shoot(page, "CreateDesignSizeStep-v3.png");
 });
 
-await stage("editor-start", async () => {
+await namedOnly("editor-start", async () => {
   await setWindow(page, 860);
   await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
   // The toolbar has no class of its own: it is the Box that holds the Text button.
@@ -902,7 +909,7 @@ await stage("editor-image-type", async () => {
   await shoot(page, "ImageTypeDialog-v3.png");
 });
 
-await stage("editor-formula-list", async () => {
+await namedOnly("editor-formula-list", async () => {
   await setWindow(page, 860);
   await openDesign(page, SAMPLES_ROUTE, SAMPLES.everything);
   // A new text box, so the panel shows the field the article inserts rather than store data.
@@ -967,7 +974,7 @@ await stage("editor-qr-content", async () => {
   await shoot(page, "AddingQrCodesSidebar-v4.png");
 });
 
-await stage("print-design-card", async () => {
+await namedOnly("print-design-card", async () => {
   await setWindow(page, 1500);
   await printFilterFromStore();
   await page.evaluate(() => {

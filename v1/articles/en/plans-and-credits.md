@@ -8,7 +8,7 @@ Prices are in US dollars. Shopify bills monthly prices and usage charges every 3
 
 This article covers only this Shopify app, not other products called Label Wizard.
 
-Prices checked: 6 December 2026. The [Label Wizard listing in the Shopify App Store](https://apps.shopify.com/label-wizard) always shows the current prices.
+Prices checked: 6 December 2026. The [Label Wizard listing in the Shopify App Store](https://apps.shopify.com/label-wizard?utm_source=help_label_wizard&utm_medium=organic&utm_campaign=label_wizard&utm_content=plans-and-credits) always shows the current prices.
 
 ### The two plans
 
@@ -116,6 +116,10 @@ Label Wizard sold these plans in the past.
 - **Pro:** $14.99 per 30 days, or $150 per year, until September 2026. Pro then became today's Unlimited plan at $24.99, and some screens still show the name Pro.
 
 If your app shows an older plan name, your price is the one on your Shopify bill. To move to a current plan, choose **Change plan**.
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 

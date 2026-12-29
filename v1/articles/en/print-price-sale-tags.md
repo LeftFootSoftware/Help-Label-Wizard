@@ -9,16 +9,16 @@ Print price tags that show each product's price, and a struck-through "Was" pric
 
 ### Add the price
 
-1. Open the design and choose **Add object**, then **Text**.
+1. Open the design and choose **Text** in the toolbar. On a narrow screen, choose **Add object** (+), then **Text**.
 2. Click inside the text box, type **@** and choose **Variant.Price**.
 3. Right after it, type **$** and choose **$MONEY()**. The price moves inside the formula.
-4. In the toolbar under the text box, raise the size and choose **Bold**. If **Size range** is ticked, raise its **Max** too.
+4. Select the price in the text box. In the toolbar under it, raise the size and choose **Bold**. If **Size range** is ticked, raise its **Max** too.
 
 The tag now shows the price in your store's currency, for example **$32.00**.
 
 ### Add the "Was" price for sale items
 
-1. Choose **Add object**, then **Text**.
+1. Choose **Text** in the toolbar. On a narrow screen, choose **Add object** (+), then **Text**.
 2. Click inside the new text box and type **Was** followed by a space.
 3. Type **@** and choose **Variant.CompareAtPrice**, then type **$** right after it and choose **$MONEY()**.
 4. Tick **Hide when empty**.
@@ -38,6 +38,10 @@ Products with a compare-at price print the struck-through "Was" price above or b
 - **The text box says the formula "can't print":** click the formula and fix what the message names. A field name typed by hand is a common cause: delete it, type **@** and choose the field from the list.
 - **"Was" prints on products that are not on sale:** tick **Hide when empty** on the "Was" text.
 - **You want a different currency from your store's:** add the code inside the brackets, for example **$MONEY(@Variant.Price, "EUR")**.
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 

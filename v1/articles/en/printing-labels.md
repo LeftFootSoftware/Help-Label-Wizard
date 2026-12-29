@@ -10,7 +10,7 @@ Pick the products and variants you need, choose your label sheet or roll, and pr
 
 ### Open Print labels
 
-Open your saved design and choose **Print**. You can also start from a product or variant page; see [Print labels from a product page](/category/printing/admin-blocks-and-actions) or [Print labels for an order](/category/printing/print-from-order).
+Open your saved design and choose **Print**. You can also start from a product, variant or order page; see [Print labels from a product page](/category/printing/admin-blocks-and-actions) or [Print labels for an order](/category/printing/print-from-order).
 
 The **Print labels** page shows your design in the **Design** card, with what it prints, for example **One label per variant**. The **Products** list has one row per record at that level: a variant, product, order or customer.
 
@@ -31,7 +31,7 @@ Designs that print one label per customer or per order have only the search box.
 
 If your **Default print quantity** is **Inventory on hand**, the page says "Quantities match inventory for the selected location, up to 500 per product. You can edit any quantity." See [Set how many labels print](/category/printing/label-quantities).
 
-![screenshot:Print labels page with the Design card, two Gift Card variants selected, Set Quantity and both quantity boxes outlined, and Print 2 labels](PrintingLabelsPage-v3.png)
+![screenshot:Print labels page with the Design card, two Gratzie variants selected, Set Quantity and both quantity boxes outlined, and Print 2 labels](PrintingLabelsPage-v3.png)
 
 ### Choose your sheet or roll
 
@@ -41,11 +41,13 @@ If your **Default print quantity** is **Inventory on hand**, the page says "Quan
 4. Compare **Sheet or roll details** and the **Layout** preview with your stock.
 5. If you are printing on a sheet you used before, click the positions that are gone. See [Print on a partly used label sheet](/category/printing/print-partly-used-sheet).
 
-![screenshot:Select a sheet or roll to print window with OL4607 and 203 DPI outlined, 24 labels per sheet, and the sheet layout preview](PrintingLabelsStockModal-v2.png)
+![screenshot:Select a sheet or roll to print window with 300 DPI, Avery 5360 and the print button outlined, and the sheet layout preview](PrintingLabelsStockModal-v2.png)
 
-If the window says "This label is small, so it will print at 600 DPI.", Label Wizard raises the resolution for that label. You do not need to change anything.
+If the window says "This label is small, so it will print at 600 DPI.", Label Wizard raises the resolution for that label. On a laser printer you do not need to change anything. On a thermal printer, choose **203 DPI**.
 
 ### Print
+
+To check the fit without spending many label credits, set one quantity to **1** and print on plain paper first.
 
 1. Choose **Print N labels** in the window.
 2. Wait while the message "Generating labels... Please wait." shows.
@@ -53,7 +55,7 @@ If the window says "This label is small, so it will print at 600 DPI.", Label Wi
 
 ### What happens
 
-The page confirms the run, for example "Successfully Printed 2 labels from 2 selected products". Each label in the PDF counts toward your plan, even if you open the PDF only to check it. See [How do plans and label credits work?](/category/getting-started/plans-and-credits).
+The page confirms the run, for example "Successfully Printed 2 labels from 2 selected products". Each label in the PDF counts toward your plan, even if you open the PDF only to check it. See [Label Wizard pricing: plans, label credits, cancelling and refunds](/category/getting-started/plans-and-credits).
 
 ### If something goes wrong
 
@@ -62,6 +64,10 @@ The page confirms the run, for example "Successfully Printed 2 labels from 2 sel
 - **A label has no barcode:** that variant has no barcode in Shopify. See [Fix common printing problems](/category/account-troubleshooting/troubleshooting-printing).
 - **The page says Customer access needed:** the design uses customer fields, and the print button stays grey until you allow access. Choose **Allow**, then print.
 - **The page says Some customer data is not available:** Shopify has not yet approved Label Wizard for some protected customer data the design uses, such as email or phone. The print button stays grey while the design uses those fields. Remove them from the design to print now.
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 

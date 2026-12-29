@@ -1,6 +1,8 @@
 ## Find your way around the label editor
 
-The editor shows your label on a canvas, with a toolbar above it and a record panel beside it. The panel is named after what the label prints from: **Variant**, **Product**, **Order** or **Customer**. Here is what each part does.
+The editor shows your label on a canvas, with a toolbar above it and a record panel beside it. Here is what each part does.
+
+The record panel is named after what the label prints from: **Variant**, **Product**, **Order** or **Customer**.
 
 ### Before you start
 
@@ -14,11 +16,11 @@ The editor shows your label on a canvas, with a toolbar above it and a record pa
 - **Record panel:** choose the variant, product, order or customer to preview. Search with the search box, for example **Search variants…**, or step through records with the arrows. On variant and product labels, narrow the list with **Product types**, **Product status** or **Product tags**. On labels that print one per order line, pick the **Order** first.
 - **Settings panel:** select an object on the canvas and its settings open below the record panel.
 
-![screenshot:Label editor: the outlined toolbar and zoom above the canvas, One label per variant under the label, and The Minimal Snowboard Winter selected in the Variant panel](StartHereEditor-v3.png)
+![screenshot:Label editor with the toolbar outlined above the canvas and the Variant panel listing the sizes of one product](StartHereEditor-v3.png)
 
 ### The toolbar buttons, left to right
 
-- **Add object:** **Text**, **Image**, **Shape**, **Barcode**, **QR Code** or **Flex region**.
+- **Add:** **Text**, **Image**, **Shape**, **Barcode**, **QR Code** or **Flex region**. A wide screen shows these as separate buttons, with **Background**. A narrow screen keeps them under **Add object** (+).
 - **Edit:** **Delete**, **Copy** or **Paste** the selected object.
 - **Layers:** **Bring to Front**, **Bring Forward**, **Send Backward** or **Send to Back**.
 - **Align to label:** line the object up with the left, right, top or bottom edge, or **Center horizontally** or **Center vertically**.
@@ -43,6 +45,10 @@ If you choose **Print** before saving, the app asks "You have unsaved changes. S
 - **The canvas shows another product's data:** choose the record in the record panel. The preview changes; the design does not.
 - **A Customer access needed banner shows:** the design uses customer fields. Choose **Allow** to let Label Wizard read your customers.
 - **Some customer data is not available:** Shopify has not yet approved Label Wizard for some protected customer data, such as email or phone. Those fields show empty, and the design can't print while it uses them. Remove them to print now.
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 

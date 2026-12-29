@@ -9,10 +9,10 @@ Add a barcode that prints each variant's own barcode or SKU, so every label scan
 
 ### Add the barcode
 
-1. Open the design and choose **Add object**, then **Barcode**.
+1. Open the design and choose **Barcode** in the toolbar. On a narrow screen, choose **Add object** (+), then **Barcode**.
 2. Select the barcode on the canvas. The **Barcode** panel opens.
 3. **Content** already holds **Variant.Barcode**, each variant's barcode. To print the SKU instead, delete it, choose **Attribute** and pick **Variant.SKU**.
-4. Leave **Format** at **Automatic**, unless a retailer asks for a specific symbol.
+4. Leave **Format** at **Automatic** for barcodes. For a SKU, choose **Code 128**. If a retailer asks for a specific symbol, choose that one.
 5. Drag the corner handles to make the barcode as wide as the label allows.
 6. In the **Variant** panel, check a few products.
 7. Choose **Save** in the **Unsaved changes** bar.
@@ -51,6 +51,10 @@ New barcodes on other labels start differently: **Product.URL** on product label
 - **Many of your products have no barcode:** see [My products have no barcodes: what now?](/category/account-troubleshooting/products-without-barcodes)
 - **The wrong one of two barcodes prints:** **Variant.Barcode** prints the first one. Insert the barcode by type instead, for example **Variant.Barcode(UPC)**.
 - **The barcode does not scan:** make it wider, keep clear space on both sides, and print one test label. See [Get sharp, scannable barcodes](/category/account-troubleshooting/print-quality-dpi).
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 
