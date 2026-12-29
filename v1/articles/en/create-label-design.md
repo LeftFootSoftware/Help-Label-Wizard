@@ -5,7 +5,7 @@ Create a new design at your label's exact size, from your sheet or roll, from a 
 ### Before you start
 
 - Know your label stock: its part number, such as Avery 5160, or its size. See [Which label stock and printer do I need?](/category/getting-started/choosing-label-stock)
-- Know what each label is for: one per variant (most product labels), per product, per order, per item ordered, or per customer (address labels).
+- Know what each label is for: one per variant (most product labels), per product, per order, per order line, or per customer (address labels).
 
 ### Choose how to start
 
@@ -21,7 +21,7 @@ Create a new design at your label's exact size, from your sheet or roll, from a 
 3. Under **Label data**, choose what the label prints from: **Variant**, **Product**, **Order** or **Customer**. Then choose **Next**.
 4. For **Product** or **Order**, choose the **Print level**, then **Next**:
    - **Product:** one label per product, or one per variant.
-   - **Order:** one label per order, or one per order line.
+   - **Order:** **Order** for one label per order, or **LineItem** for one per order line.
 5. In **Select Shape**, **Rectangle** is already chosen. Choose **Circle** if your labels are round, then **Next**.
 6. Choose the size:
    - **Sheet or roll:** search by part number, brand or size, or filter by **Manufacturer**, then pick your sheet or roll.
@@ -36,7 +36,7 @@ Create a new design at your label's exact size, from your sheet or roll, from a 
 
 - The design opens in the editor at the size you chose.
 - The editor shows what the design prints under the label, for example **One label per variant**.
-- If you chose **Customer**, Label Wizard asks you to allow customer access in Shopify. Choose **Allow** so customer fields can print.
+- If you chose **Order** or **Customer**, Shopify can ask you to give Label Wizard access to customer data. Choose **Update** or **Allow** so customer fields can print.
 
 ### Save and find your design
 
@@ -51,6 +51,10 @@ Create a new design at your label's exact size, from your sheet or roll, from a 
 - **Customer can't be chosen:** the note "Customer names are not available in Label Wizard for this shop yet" means Shopify hasn't approved Label Wizard to read customer names for your store.
 - **Your size is not in the list:** use the **Custom size** tab, or add your stock. See [Add a label size that isn't listed](/category/sheets-rolls-templates/custom-label-template).
 - **A size search finds nothing:** clear it, choose a **Manufacturer**, or switch to **Custom size**.
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 

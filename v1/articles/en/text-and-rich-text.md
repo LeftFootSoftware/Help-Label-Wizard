@@ -8,7 +8,7 @@ Add words, product photos, logos and shapes to a label, and set how each one loo
 
 ### Add text
 
-1. Choose **Add object**, then **Text**.
+1. Choose **Text** in the toolbar. On a narrow screen, choose **Add object** (+), then **Text**.
 2. Click inside the text box in the panel and type your words. To add a product field, type **@**.
 3. In the toolbar under the text box, choose the font, the **Text** colour and the size.
 4. Choose **Save** in the **Unsaved changes** bar.
@@ -29,7 +29,7 @@ For fields and formulas, see [Show product data on a label](/category/designing-
 
 ### Add an image
 
-1. Choose **Add object**, then **Image**.
+1. Choose **Image** in the toolbar. On a narrow screen, choose **Add object** (+), then **Image**.
 2. In **Select image type**, choose **Product** or **Variant** to show each product's own photo, or **Custom** for an image of your own, such as a logo.
 3. Drag the corner handles to size it.
 4. In the **Variant** panel, check a few products.
@@ -40,7 +40,7 @@ Under **Style**, **Opacity** fades the image and **Make background transparent**
 
 ### Add a shape
 
-1. Choose **Add object**, then **Shape**.
+1. Choose **Shape** in the toolbar. On a narrow screen, choose **Add object** (+), then **Shape**.
 2. In **Select shape**, choose **Box**, **Rectangle**, **Circle**, **Ellipse**, **Line**, **Triangle** or **Polygon**.
 3. In the panel, set **Fill**, **Stroke**, **Border width** and, for corners, **Corner radius**.
 
@@ -53,7 +53,11 @@ Use shapes for borders, colour blocks and dividers.
 - **You want only part of a product name in bold:** a product field cannot be part bold. Type those words as plain text instead.
 - **A shape or image covers the price or barcode:** select it, choose **Layers**, then **Send to Back**.
 - **Text prints too small to read:** raise **Min** under **Size range**, or make the text box larger.
-- **You can't find the Rich text box or the Style section:** they are gone. The formatting toolbar is always under the text box, and size and colour are in it.
+- **You can't find the Rich text box or the Style section for text:** the formatting toolbar under the text box replaces them. Size and colour are in it. Images, barcodes and QR codes still have **Style**.
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 

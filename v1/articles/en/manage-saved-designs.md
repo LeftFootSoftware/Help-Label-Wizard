@@ -25,7 +25,7 @@ From the label editor, choose **My designs** in the app's menu to go back to you
 3. In **New design name**, keep the suggested name or type your own, then choose **Duplicate design**.
 4. To change the copy, click its picture, or open its menu and choose **Edit design**.
 
-Use a copy to try a new layout or a second label size without changing the design you print today.
+Use a copy to try a new layout without changing the design you print today. A copy keeps the same label size; for another size, create a new design.
 
 ### Delete a design
 
@@ -43,6 +43,10 @@ Deleting cannot be undone. Your products and their barcodes in Shopify do not ch
 
 - **You have several designs with the same name and a number, such as "-(3)":** each **Use this design** click in the **Design gallery** makes a new copy. Delete the extras.
 - **You are not sure which copy you print with:** rename them clearly, for example by label size or stock part number.
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 

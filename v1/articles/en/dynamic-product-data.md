@@ -1,6 +1,6 @@
 ## Show product data on a label
 
-Fill a label with each record's own name, price, SKU, barcode and other fields, so one design prints the right label for every variant, product, order line or customer.
+Put each record's own name, price, SKU or barcode on a label, so one design prints the right label every time. It works for products, orders and customers.
 
 ### Before you start
 
@@ -9,13 +9,13 @@ Fill a label with each record's own name, price, SKU, barcode and other fields, 
 
 ### Insert a field into text
 
-1. Choose **Add object**, then **Text**.
+1. Choose **Text** in the toolbar. On a narrow screen, choose **Add object** (+), then **Text**.
 2. Click inside the text box.
 3. Type **@**, or choose **Attribute**. The field list opens.
 4. Choose a field, for example **Variant.DisplayName**.
 5. In the record panel, for example **Variant**, choose a few records and check the preview.
 
-![screenshot:Text panel with @ typed in the text box and the field list open, from Variant.DisplayName to Product.Title and Product.Handle](ProductDataFieldList-v2.png)
+![screenshot:Text panel with @ typed in the text box and the field list open, from Variant.DisplayName to Product.Title](ProductDataFieldList-v2.png)
 
 ### What happens
 
@@ -58,7 +58,12 @@ The list has no field for weight, inventory quantity, cost or location.
 - **The editor shows a faint grey barcode that does not print:** that is a placeholder for a product with no barcode. The printed label leaves the space empty.
 - **A price prints in the wrong currency:** see [Print price and sale tags](/category/designing-labels/print-price-sale-tags).
 
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
+
 ### Related articles
 
+- [Print metafields on labels](/category/designing-labels/metafields-on-labels)
 - [Print barcode labels for your products and variants](/category/printing/printing-labels)
 - [Fix common printing problems](/category/account-troubleshooting/troubleshooting-printing)

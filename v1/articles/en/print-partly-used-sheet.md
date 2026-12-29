@@ -34,6 +34,10 @@ Choose **Clear** next to the counter. Every position is free again.
 - **Labels are shifted on the sheet:** set scale to 100% and margins to None in the print dialog. See [Fix common printing problems](/category/account-troubleshooting/troubleshooting-printing).
 - **Your sheet is not in the list:** its size does not match the design. See [Fix common printing problems](/category/account-troubleshooting/troubleshooting-printing).
 
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
+
 ### Related articles
 
 - [Which label stock and printer do I need?](/category/getting-started/choosing-label-stock)

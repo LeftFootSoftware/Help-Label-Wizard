@@ -6,6 +6,8 @@ Copy a ready-made design from the **Design gallery**, then change it to fit your
 
 - Know your label size. See [Find your label sheet or roll (Avery, Online Labels, Dymo, Uline)](/category/sheets-rolls-templates/sheets-and-rolls).
 
+![screenshot:Design gallery with eight ready-made designs, each showing its size and a Use this design button, and the mm, cm and in switch](DesignGallery.png)
+
 ### Copy a design
 
 1. In the app's menu, choose **Design gallery**. You can also choose **Browse ready-made designs** on the **Design a label** page.
@@ -39,6 +41,10 @@ The gallery previews use sample products. Your own products show once you open y
 - **You have extra copies of a design:** each **Use this design** click makes a new one. In **My designs**, open the card's menu and choose **Delete design**. Deleting cannot be undone.
 - **You want a clearer name:** in **My designs**, open the card's menu and choose **Rename design**. See [Rename, copy or delete a saved design](/category/designing-labels/manage-saved-designs).
 - **No design matches your label size:** start from your sheet or roll instead. See [Create a label design](/category/designing-labels/create-label-design).
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 

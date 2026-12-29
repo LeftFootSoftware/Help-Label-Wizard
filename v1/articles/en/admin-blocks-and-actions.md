@@ -21,6 +21,7 @@ Print labels for one product, or one variant, straight from its page in your Sho
 1. In **Products**, tick the products you want. You can select up to 100.
 2. Choose **More actions**, then **Print labels**.
 3. In **Print labels for N products**, choose the **Design**, then choose **Print labels**.
+4. The **Print labels** page opens in a new browser tab with the products' variants ticked. Check the counts, choose your sheet or roll, and print.
 
 ### Other Label Wizard items on the page
 
@@ -35,6 +36,10 @@ Print labels for one product, or one variant, straight from its page in your Sho
 - **Nothing seems to open:** the print page opens in a new browser tab. Look for it, and allow pop-ups for Shopify admin if your browser blocked it.
 - **Edit label design keeps loading:** close it and open the design from **My designs** in Label Wizard instead.
 - **The design you want is not listed:** only saved designs show. Save it in Label Wizard first.
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 

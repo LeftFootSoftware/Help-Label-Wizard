@@ -4,7 +4,7 @@ Print labels for the items in one Shopify order, with each line's label count se
 
 ### Before you start
 
-- A saved design that prints **One label per variant**, **One label per order line** or **One label per item ordered**. See [Create a label design](/category/designing-labels/create-label-design).
+- A saved design that prints **One label per variant** or **One label per order line**. See [Create a label design](/category/designing-labels/create-label-design).
 
 ### Print from the order
 
@@ -30,6 +30,10 @@ Print labels for the items in one Shopify order, with each line's label count se
 - **The page shows an error, or lists every order in your store:** the design prints one label per customer or per order. Choose a design that prints one label per variant or per order line.
 - **Nothing seems to open:** the print page opens in a new browser tab. Look for it, and allow pop-ups for Shopify admin if your browser blocked it.
 - **The design you want is not in the list:** only saved designs show. Open it in Label Wizard and choose **Save** first.
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 

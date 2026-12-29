@@ -8,7 +8,7 @@ Add a QR code that opens each product's page, or holds another product field, wh
 
 ### Add the QR code
 
-1. Open the design and choose **Add object**, then **QR Code**.
+1. Open the design and choose **QR Code** in the toolbar. On a narrow screen, choose **Add object** (+), then **QR Code**.
 2. Select the QR code on the canvas. The **QR code** panel opens.
 3. A new QR code holds your label's code field: **Variant.Barcode** on variant labels, **Product.URL** on product labels, **Order.Number** on order labels, and nothing on customer labels. To hold something else, click right after the field in the **Content** box and press Backspace.
 4. Choose **Attribute** and pick a field, for example **Product.URL**.
@@ -47,6 +47,10 @@ The **Design gallery** has three: **Product Details**, **Round product QR Code**
 - **Value is empty for a product:** that product has no value in the chosen field. Choose another field, or fill it in Shopify.
 - **The QR code holds the barcode number, not a link:** in the **Content** box, remove **Variant.Barcode** first, then choose **Attribute** and pick **Product.URL**.
 - **Value shows more than one thing run together:** **Content** holds more than one field. Remove the extra one.
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 

@@ -27,7 +27,7 @@ Names wrap onto extra lines at the spaces. A name that still needs room shrinks,
 
 A **Flex region** is a box divided into slots that share its space, for example name, price and SKU stacked in one area. The ready-made **Hangtag Sticker** design uses one; start from it and change the fields in its slots. See [Start from a ready-made design](/category/designing-labels/design-library).
 
-To add one, choose **Add object**, then **Flex region**. It starts with three slots. To fill a slot, select the slot, choose **Add object**, then **Text**. A **Shape** added this way sits loose on the label, not in a slot.
+To add one, choose **Flex region** in the toolbar. On a narrow screen, choose **Add object** (+), then **Flex region**. It starts with three slots. To fill a slot, select the slot, then add **Text** the same way. A **Shape** added this way sits loose on the label, not in a slot.
 
 In the region's panel:
 
@@ -43,6 +43,10 @@ To close the gap when a field is empty for a product, such as a compare-at price
 - **The top or bottom line is cut off:** the name needs more lines than the box holds. Lower **Min**, or make the box taller. In a test, a long name cut off at Min 12 printed in full at Min 6.
 - **A name written as one long word does not wrap:** Label Wizard wraps at spaces. Add a space to the name in Shopify, or print a shorter name.
 - **The name is too long for any size:** keep a short label name in a metafield and insert it with **@** instead of the full title. The metafield shows in the **@** list when the product in the **Variant** panel has a value for it.
+
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
 
 ### Related articles
 

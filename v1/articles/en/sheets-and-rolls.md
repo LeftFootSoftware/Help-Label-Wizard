@@ -42,6 +42,10 @@ A design started here prints one label per variant. To print one label per custo
 - **Your part number finds nothing:** try another number printed on the pack. If none match, add the size yourself. See [Add a label size that isn't listed](/category/sheets-rolls-templates/custom-label-template).
 - **A filter hides cards you expect:** choose **Clear** in each filter, or remove its chip.
 
+### Need help?
+
+On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, or **Book a call** for help on Zoom.
+
 ### Related articles
 
 - [Which label stock and printer do I need?](/category/getting-started/choosing-label-stock)
