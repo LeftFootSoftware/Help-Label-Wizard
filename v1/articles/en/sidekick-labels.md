@@ -1,48 +1,92 @@
 ## Design a label with Shopify Sidekick
 
-Ask Shopify Sidekick to build a label design, or to change one you have. Sidekick opens it in the Label Wizard editor, and you save it there.
+Describe your label in plain words. Shopify Sidekick designs it in Label Wizard, then you check it, save it and print it.
+
+Sidekick is Shopify's AI assistant, built into your Shopify admin.
 
 ### Before you start
 
-- Your store needs Sidekick. **Create with Sidekick** only shows when Sidekick can open in your admin, so you won't see it in the Shopify mobile app.
-- Know your label size, or the part number of your sheet or roll, such as Avery 5160. Sidekick asks for it if you don't say.
+- **Use a computer.** Label Wizard's Sidekick button doesn't show in the Shopify mobile app.
+- **Check that your products have barcodes.** Label Wizard prints the barcodes saved on your products. It doesn't create barcode numbers. No barcodes yet? You can print the SKU as the barcode instead, as shown below.
+- **Find your label size.** In Label Wizard, open **Sheets and rolls** and search for the number on your label pack. Use the size Label Wizard shows, even if the pack says something slightly different. For example, Avery 5160 shows 2.59 x 1.00 in. Can't find yours? See [Add a label size that isn't listed](/category/sheets-rolls-templates/custom-label-template).
 
-![screenshot:Design a label page with ready-made designs and the Create with Sidekick button outlined at the bottom](SidekickCreateButton.png)
+![screenshot:Sheets and rolls page searched for 5160, with the size 2.59 x 1.00 in and the Work with Sidekick bar outlined](SidekickFindLabelSize.png)
 
-### Create a label
+### Ask Sidekick for the label
 
-1. Open Sidekick in one of these ways:
-   - In **My designs**, choose **Design a label**, then **Create with Sidekick** at the bottom of the page.
-   - In the **Create new design** window, choose **Create with Sidekick** under the design name.
-   - Open Sidekick from anywhere in the Shopify admin.
-2. Say what the label is for, its size and what it shows. For example:
-   - "Create a 2 x 1 in price label with the product name, price and barcode."
-   - "Make an Avery 5160 address label for my customers."
-3. Answer Sidekick's questions. If it asks to use Label Wizard, choose **Yes**. It asks for the size if you didn't give one, and on a large product label it asks whether you want the product image.
-4. Sidekick opens the new design in the editor, already laid out. Check it, then choose **Save**.
+1. Click the **Work with Sidekick** bar at the bottom of your Shopify admin.
+2. Type what you want on the label. Copy this request and change 4 x 2 to your own label size:
+   - "Create a 4 x 2 inch label with the product title, the size, the variant image, the barcode, and the price with a dollar sign."
+3. If Sidekick asks to use Label Wizard, choose **Yes**, then **Submit** if you see it.
+4. Wait until Sidekick says your label is ready. This can take one to two minutes. The design opens in the Label Wizard editor.
 
-### Change a saved design
+![screenshot:Sidekick chat with the 4 x 2 inch label request, and the reply that the label is ready to review and save](SidekickRequestReply.png)
 
-1. Ask Sidekick to open the design by name and say what to change, for example "Open my hang tag label and make the barcode bigger."
-2. Sidekick opens the design in the editor and makes the change. You can ask for more changes: move, resize or restyle a part, add or remove one, or change what it prints.
-3. Choose **Save** to keep the changes. Nothing is saved until you do.
+Change the request to fit your products:
 
-### What happens
+- **No sizes?** "The size" means a product option, such as 8 oz or Medium. Leave it out if your products don't have one.
+- **No barcodes?** Replace "the barcode" with "the SKU as a barcode". Use these labels for scanning in your own store. Retailers and marketplaces may ask for a UPC, EAN or GTIN. See [My products have no barcodes: what now?](/category/account-troubleshooting/products-without-barcodes)
+- **Many products?** Don't name one in the request. The same design fills in each product's own details.
+- **Not selling in dollars?** Ask for your own currency sign, and check the price on the label before you save.
+- **Want more on the label?** You can also ask for the SKU, vendor, compare-at price, a sale price, a QR code or a border.
 
-- **Product labels** print one label per variant. Sidekick can add the image, name, options, price, compare-at price, a sale price, SKU, vendor, barcode, QR code and a border.
-- **Customer address labels** print one label per customer, with the name, address, email, phone, a QR code and a border.
-- If Sidekick leaves out a part because it didn't fit, it tells you which one.
-- When a customer label opens, Label Wizard asks you to allow customer access. Choose **Allow**. Until Shopify approves Label Wizard for protected customer data, Sidekick leaves out email and phone and tells you why.
-- Sidekick leaves some things to the editor: making a new size of a design, round labels, and list, reference or rich text metafields. Make those changes yourself. See [Find your way around the label editor](/category/designing-labels/label-editor-basics).
+You can also start in Label Wizard. In **My designs**, choose **Design a label**, then **Create with Sidekick**.
+
+### Check the label and save it
+
+1. In the **Variant** panel, search for one of your products and choose it. A variant is one version of a product, such as the 8 oz or the 12 oz candle.
+2. Choose two or three more products. Check that long names fit, and that the barcode is solid black. A faint grey barcode doesn't print.
+3. Choose **Save**. Sidekick doesn't save the design for you.
+
+![screenshot:Variant panel searched for candle with the 12 oz candle chosen, and the label showing its photo, name, size, price and barcode](SidekickCheckVariants.png)
+
+![screenshot:Label editor with a finished candle label and the Save button outlined in the Unsaved changes bar](SidekickLabelSave.png)
+
+### Print one label first
+
+A wrong setting can waste a whole sheet, so test with one label. The test counts as one label on your plan.
+
+1. In the editor, choose **Print**.
+2. Search for a product, tick one variant and set its quantity to **1**.
+3. Choose **Print 1 label** at the top right of the page. The **Select a sheet or roll to print** window opens.
+4. Open **Sheet or roll** and pick the number on your pack. Always check this, because a roll may be selected even if you use sheets.
+5. Check **Printer resolution (DPI)**: 203 for a thermal label printer, 300 for a laser printer.
+6. Choose **Print 1 label** in the window.
+7. In your browser's print window, set the scale to **100%** and margins to **None**. If you use sheets, print on plain paper and hold it against a label sheet. If you get a PDF instead, open it and print it with the same settings.
+8. If the label lines up, load your labels. Tick the rest of your products, set the quantities, and print with the same settings.
+
+![screenshot:Print labels page with the 8 oz candle ticked and its quantity set to 1](SidekickPrintOneLabel.png)
+
+![screenshot:Select a sheet or roll to print window with Avery 5163 chosen and the Print 1 label button outlined](SidekickPickSheet.png)
+
+For more on printing, see [Print barcode labels for your products and variants](/category/printing/printing-labels).
+
+### Change a design you saved
+
+Ask Sidekick to open the design by name and say what to change. For example: "Open my candle label and make the barcode bigger." Check the result, then choose **Save**.
+
+Sidekick can't make a round label, or a new size of a design you already have. For those, [create a new design](/category/designing-labels/create-label-design) yourself. It also can't add list, reference or rich text metafields. Add those in the [label editor](/category/designing-labels/label-editor-basics).
+
+### Make customer address labels
+
+Ask for an address label and give the size. For example: "Make an Avery 5160 address label for my customers."
+
+Each label shows one customer's name and address. If Label Wizard asks for access to customer data, choose **Allow**. You can't add email or phone yet.
+
+Check the label and choose **Save**. On the print page, tick only the customers you want, and print one label first.
 
 ### If something goes wrong
 
-- **"Sidekick could not be opened":** open Sidekick from the Shopify admin and ask again.
-- **"No saved label matches…":** Sidekick couldn't find a design with that name. Check the name in **My designs** and ask again with the exact name.
+- **You don't see Work with Sidekick:** check that you're on a computer. If it's still missing, Sidekick may not be available in your admin. You can [create the design yourself](/category/designing-labels/create-label-design).
+- **The barcode shows EMPTY:** choose another variant in the **Variant** panel, then go back to the first one. If it still shows EMPTY, check the variant's **Barcode** field in Shopify.
+- **The barcode is faint grey:** that variant has no barcode in Shopify, so no barcode prints.
+- **Sidekick asks which variant you mean:** your request names a product. Ask again without the product name.
+- **The price has no dollar sign:** ask Sidekick to "show the price with a dollar sign".
+- **Something is missing from the label:** it may not have fitted. Sidekick tells you what it left out.
+- **"No saved label matches…":** copy the exact name from **My designs** and ask again.
 - **"More than one saved label matches…":** tell Sidekick which of the listed designs to open.
-- **"Sidekick did not say which saved label to open":** tell Sidekick the name of the design to change.
-- **"Sidekick could not build the label":** the message says what was wrong. Ask Sidekick to try again.
-- **You don't see Create with Sidekick:** Sidekick isn't available in this admin. Create the design yourself. See [Create a label design](/category/designing-labels/create-label-design).
+- **"Sidekick did not say which saved label to open":** ask again with the name of the design.
+- **"Sidekick could not be opened" or "Sidekick could not build the label":** read the reason if there is one, then ask again from the **Work with Sidekick** bar.
 
 ### Need help?
 
@@ -50,6 +94,6 @@ On the Label Wizard **Dashboard**, choose **Chat with us** to message the team, 
 
 ### Related articles
 
-- [Create a label design](/category/designing-labels/create-label-design)
-- [Show product data on a label](/category/designing-labels/dynamic-product-data)
 - [Print barcode labels for your products and variants](/category/printing/printing-labels)
+- [My products have no barcodes: what now?](/category/account-troubleshooting/products-without-barcodes)
+- [Create a label design](/category/designing-labels/create-label-design)

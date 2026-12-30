@@ -26,7 +26,9 @@ node scripts/check-help.mjs            # --unused lists the images no article sh
 A default run does not write these, so it cannot replace a real screenshot with sample data:
 `StartHereEditor-v3.png`, `PrintingLabelsPage-v3.png`, `FormulasFunctionList-v3.png`,
 `ProductDataFieldList-v2.png`, `DesignGallery.png`, `SidekickCreateButton.png`,
-`PrintingLabelsStockModal-v2.png`.
+`PrintingLabelsStockModal-v2.png`,
+`SidekickFindLabelSize.png`, `SidekickRequestReply.png`, `SidekickCheckVariants.png`,
+`SidekickLabelSave.png`, `SidekickPrintOneLabel.png`, `SidekickPickSheet.png`.
 
 Stages that write only unused files also run only when named.
 
